@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" aria-label="Hardware Abstraction and Driver Boundaries" xml:lang="en"> <title id="t">Hardware Abstraction and Driver Boundaries</title> <desc id="d">Arrows connect application, sensor service, driver interface, bus adapter and simulated registers; status values return upward.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+
+
+<style>text{font-family:Arial,DejaVu Sans,sans-serif;fill:#1f2937} .h{font-size:25px;font-weight:bold} .s{font-size:16px} .b{font-size:20px;font-weight:bold} .n{font-size:14px} .box{fill:#fff;stroke:#315b7a;stroke-width:2} .muted{stroke:#8196a7;stroke-width:1.5} .line{stroke:#315b7a;stroke-width:2.4;fill:none;marker-end:url(#arr)} .dash{stroke:#777;stroke-width:2;fill:none;stroke-dasharray:7 6} .ok{fill:#e7f4ea;stroke:#3d7a5a;stroke-width:2} .bad{fill:#fff0ec;stroke:#b36b58;stroke-width:2}</style>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#315b7a"/></marker></defs>
+<text x="34" y="50" class="h">Hardware Abstraction and Driver Boundaries</text>
+<path d="M34 70 H926" class="muted"/>
+<rect x="180" y="110" width="600" height="78" rx="9" class="box"/>
+<text x="480.0" y="144.0" font-size="19" text-anchor="middle">Application</text>
+<text x="480.0" y="168.0" font-size="15" text-anchor="middle">mV + status only</text>
+<path d="M480 188 L480 214" class="line"/>
+<rect x="180" y="219" width="600" height="78" rx="9" class="box"/>
+<text x="480.0" y="253.0" font-size="19" text-anchor="middle">Sensor service</text>
+<text x="480.0" y="277.0" font-size="15" text-anchor="middle">check code, scale</text>
+<path d="M480 297 L480 323" class="line"/>
+<rect x="180" y="328" width="600" height="78" rx="9" class="box"/>
+<text x="480.0" y="362.0" font-size="19" text-anchor="middle">Driver port</text>
+<text x="480.0" y="386.0" font-size="15" text-anchor="middle">read_raw(ctx, out)</text>
+<path d="M480 406 L480 432" class="line"/>
+<rect x="180" y="437" width="600" height="78" rx="9" class="box"/>
+<text x="480.0" y="471.0" font-size="19" text-anchor="middle">Bus adapter / fake</text>
+<text x="480.0" y="495.0" font-size="15" text-anchor="middle">register access (model)</text>
+<text x="80" y="277" text-anchor="middle" class="b">HAL</text>
+<text x="857" y="277" text-anchor="middle" class="s">Status</text>
+<path d="M810 500 L810 145" class="line"/>
+<path d="M158 220 L158 400" class="dash"/>
+<text x="480" y="562" text-anchor="middle" class="s">Host model / no physical hardware</text>
+</svg>

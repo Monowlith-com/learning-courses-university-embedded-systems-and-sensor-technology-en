@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="MEMS mass and springs" xml:lang="en"> <title>MEMS mass and springs</title> <desc>A movable mass between fixed electrodes, attached to springs; acceleration a, displacement x, and gaps d±x labeled.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="480" y="55" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#173047" text-anchor="middle" font-weight="bold">MEMS mass and springs</text>
+<text x="480" y="86" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#506577" text-anchor="middle" font-weight="normal">Idealized static differential-capacitance model</text>
+<line x1="42" y1="108" x2="918" y2="108" stroke="#d7e4eb" stroke-width="2" />
+<rect x="62" y="155" width="835" height="320" rx="14" fill="#fafdff" stroke="#dce7ec" stroke-width="2"/>
+<rect x="93" y="295" width="36" height="114" rx="3" fill="#d8e8f0" stroke="#3475a3" stroke-width="2"/>
+<rect x="831" y="295" width="36" height="114" rx="3" fill="#d8e8f0" stroke="#3475a3" stroke-width="2"/>
+<rect x="299" y="246" width="19" height="98" rx="3" fill="#d8e8f0" stroke="#3475a3" stroke-width="2"/>
+<rect x="642" y="246" width="19" height="98" rx="3" fill="#d8e8f0" stroke="#3475a3" stroke-width="2"/>
+<rect x="352" y="251" width="254" height="135" rx="9" fill="#c7e6e5" stroke="#087d86" stroke-width="2"/>
+<text x="307" y="232" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#173047" text-anchor="middle" font-weight="normal">Fixed electrode</text>
+<text x="655" y="232" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#173047" text-anchor="middle" font-weight="normal">Fixed electrode</text>
+<text x="480" y="303" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#173047" text-anchor="middle" font-weight="bold">Proof mass</text>
+<text x="480" y="336" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">m = 1 µg • k = 2 N/m</text>
+<polyline points="129.0,393.0 151.3,365.0 173.6,393.0 195.9,365.0 218.2,393.0 240.5,365.0 262.8,393.0 285.1,365.0 307.4,393.0 329.7,365.0 352.0,393.0" fill="none" stroke="#3475a3" stroke-width="4"/>
+<polyline points="606.0,393.0 628.5,365.0 651.0,393.0 673.5,365.0 696.0,393.0 718.5,365.0 741.0,393.0 763.5,365.0 786.0,393.0 808.5,365.0 831.0,393.0" fill="none" stroke="#3475a3" stroke-width="4"/>
+<line x1="480" y1="223" x2="525" y2="223" stroke="#b43b37" stroke-width="3" /><polygon points="525,223 514.0,218.0 514.0,228.0" fill="#b43b37"/>
+<text x="495" y="205" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#b43b37" text-anchor="middle" font-weight="bold">x = 4.905 nm</text>
+<text x="326" y="437" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#3475a3" text-anchor="middle" font-weight="normal">d + x</text>
+<text x="640" y="437" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#3475a3" text-anchor="middle" font-weight="normal">d − x</text>
+<text x="480" y="513" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#173047" text-anchor="middle" font-weight="bold">a = 9.81 m/s²    ΔC ≈ 4.905 fF</text>
+<text x="480" y="551" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#506577" text-anchor="middle" font-weight="normal">Simplified geometry, not a device layout</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="DAC output, filtering and readback" xml:lang="en"> <title>DAC output, filtering and readback</title> <desc>Block diagram with DAC, low-pass, readback ADC, staircase setpoint and smoothed voltage response.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36" y="48" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#18212c" font-weight="bold" text-anchor="start">DAC output, filtering and readback</text>
+<text x="36" y="80" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#536579" font-weight="normal" text-anchor="start">Ideal unipolar 10-bit model · 3.3 V reference</text>
+<line x1="36" y1="98" x2="925" y2="98" stroke="#d4dce3" stroke-width="2"/>
+<text x="53" y="149" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="bold" text-anchor="start">Virtual output path</text>
+<rect x="54" y="177" width="164" height="75" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="136.0" y="222" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#087a72" font-weight="bold" text-anchor="middle">DAC 10 bit</text>
+<rect x="281" y="177" width="170" height="75" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="366.0" y="222" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#087a72" font-weight="bold" text-anchor="middle">RC</text>
+<rect x="515" y="177" width="171" height="75" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="600.5" y="222" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#087a72" font-weight="bold" text-anchor="middle">Output</text>
+<line x1="218" y1="213" x2="281" y2="213" stroke="#235aa8" stroke-width="3"/>
+<line x1="451" y1="213" x2="515" y2="213" stroke="#235aa8" stroke-width="3"/>
+<line x1="599" y1="252" x2="599" y2="283" stroke="#b75e20" stroke-width="2"/>
+<line x1="599" y1="283" x2="385" y2="283" stroke="#b75e20" stroke-width="2"/>
+<rect x="297" y="266" width="90" height="37" fill="#fff6ef" stroke="#b75e20" stroke-width="2" rx="5"/>
+<text x="341" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#a1531c" font-weight="bold" text-anchor="middle">ADC</text>
+<text x="700" y="203" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#536579" font-weight="normal" text-anchor="start">Setpoint</text>
+<text x="700" y="232" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#087a72" font-weight="bold" text-anchor="start">1.650 V</text>
+<text x="46" y="343" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="bold" text-anchor="start">Steps (DAC) and settling (RC)</text>
+<line x1="88" y1="512" x2="887" y2="512" stroke="#18212c" stroke-width="2"/>
+<line x1="88" y1="512" x2="88" y2="355" stroke="#18212c" stroke-width="2"/>
+<path d="M100.00,496.00 L300.00,496.00 L300.00,394.00 L540.00,394.00 L540.00,365.00 L830.00,365.00" fill="none" stroke="#b75e20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100.00,496.00 L104.00,496.00 L108.00,496.00 L112.00,496.00 L116.00,496.00 L120.00,496.00 L124.00,496.00 L128.00,496.00 L132.00,496.00 L136.00,496.00 L140.00,496.00 L144.00,496.00 L148.00,496.00 L152.00,496.00 L156.00,496.00 L160.00,496.00 L164.00,496.00 L168.00,496.00 L172.00,496.00 L176.00,496.00 L180.00,496.00 L184.00,496.00 L188.00,496.00 L192.00,496.00 L196.00,496.00 L200.00,496.00 L204.00,496.00 L208.00,496.00 L212.00,496.00 L216.00,496.00 L220.00,496.00 L224.00,496.00 L228.00,496.00 L232.00,496.00 L236.00,496.00 L240.00,496.00 L244.00,496.00 L248.00,496.00 L252.00,496.00 L256.00,496.00 L260.00,496.00 L264.00,496.00 L268.00,496.00 L272.00,496.00 L276.00,496.00 L280.00,496.00 L284.00,496.00 L288.00,496.00 L292.00,496.00 L296.00,496.00 L300.00,496.00 L304.00,490.70 L308.00,485.68 L312.00,480.92 L316.00,476.40 L320.00,472.12 L324.00,468.07 L328.00,464.22 L332.00,460.57 L336.00,457.12 L340.00,453.84 L344.00,450.73 L348.00,447.78 L352.00,444.99 L356.00,442.34 L360.00,439.83 L364.00,437.45 L368.00,435.19 L372.00,433.06 L376.00,431.03 L380.00,429.10 L384.00,427.28 L388.00,425.55 L392.00,423.91 L396.00,422.36 L400.00,420.89 L404.00,419.49 L408.00,418.17 L412.00,416.91 L416.00,415.72 L420.00,414.59 L424.00,413.52 L428.00,412.51 L432.00,411.55 L436.00,410.64 L440.00,409.77 L444.00,408.95 L448.00,408.18 L452.00,407.44 L456.00,406.74 L460.00,406.08 L464.00,405.45 L468.00,404.86 L472.00,404.29 L476.00,403.76 L480.00,403.25 L484.00,402.77 L488.00,402.32 L492.00,401.89 L496.00,401.48 L500.00,401.09 L504.00,400.72 L508.00,400.37 L512.00,400.04 L516.00,399.73 L520.00,399.43 L524.00,399.15 L528.00,398.88 L532.00,398.63 L536.00,398.39 L540.00,398.16 L544.00,396.44 L548.00,394.80 L552.00,393.26 L556.00,391.79 L560.00,390.40 L564.00,389.08 L568.00,387.83 L572.00,386.64 L576.00,385.52 L580.00,384.45 L584.00,383.44 L588.00,382.48 L592.00,381.58 L596.00,380.71 L600.00,379.90 L604.00,379.12 L608.00,378.39 L612.00,377.70 L616.00,377.04 L620.00,376.41 L624.00,375.82 L628.00,375.26 L632.00,374.72 L636.00,374.22 L640.00,373.74 L644.00,373.29 L648.00,372.86 L652.00,372.45 L656.00,372.06 L660.00,371.69 L664.00,371.35 L668.00,371.02 L672.00,370.70 L676.00,370.41 L680.00,370.13 L684.00,369.86 L688.00,369.61 L692.00,369.37 L696.00,369.14 L700.00,368.93 L704.00,368.72 L708.00,368.53 L712.00,368.35 L716.00,368.17 L720.00,368.01 L724.00,367.85 L728.00,367.70 L732.00,367.56 L736.00,367.43 L740.00,367.30 L744.00,367.18 L748.00,367.07 L752.00,366.96 L756.00,366.86 L760.00,366.76 L764.00,366.67 L768.00,366.59 L772.00,366.50 L776.00,366.43 L780.00,366.35 L784.00,366.28 L788.00,366.21 L792.00,366.15 L796.00,366.09 L800.00,366.04 L804.00,365.98 L808.00,365.93 L812.00,365.88 L816.00,365.84 L820.00,365.79 L824.00,365.75 L828.00,365.71" fill="none" stroke="#235aa8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="345" y1="548" x2="385" y2="548" stroke="#b75e20" stroke-width="3"/>
+<text x="394" y="554" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#b75e20" font-weight="normal" text-anchor="start">DAC</text>
+<line x1="515" y1="548" x2="555" y2="548" stroke="#235aa8" stroke-width="3"/>
+<text x="565" y="554" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#235aa8" font-weight="normal" text-anchor="start">Filtered</text>
+<text x="61" y="589" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#536579" font-weight="normal" text-anchor="start">Shared reference errors can be hidden in readback.</text>
+</svg>

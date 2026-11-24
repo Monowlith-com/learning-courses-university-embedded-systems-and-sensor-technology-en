@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Shared bus budget" xml:lang="en"> <title>Shared bus budget</title> <desc>Two horizontal time bars: four sensors 8.6 ms, ten sensors 21.5 ms, deadline at 20 ms.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif} .big{font-size:24px;font-weight:700;fill:#1c2b42}.sub{font-size:17px;fill:#596b7b}.lab{font-size:18px;fill:#1c2b42}.num{font-size:20px;font-weight:700;fill:#175c97}</style>
+<text x="44" y="60" class="big">Shared bus budget</text>
+<text x="44" y="93" class="sub">Synthetic calculation model · not a hardware measurement</text>
+<rect x="46" y="132" width="868" height="105" rx="8" fill="#eaf2f8" stroke="#d7e3ea"/>
+<text x="69" y="168" class="num">Measurement path</text>
+<rect x="65" y="185" width="130" height="38" rx="8" fill="#ffffff" stroke="#d7e3ea"/>
+<text x="130" y="209" class="lab" text-anchor="middle">Sensor</text>
+<text x="208" y="210" class="num" text-anchor="middle">→</text>
+<rect x="225" y="185" width="130" height="38" rx="8" fill="#ffffff" stroke="#d7e3ea"/>
+<text x="290" y="209" class="lab" text-anchor="middle">Conversion</text>
+<text x="368" y="210" class="num" text-anchor="middle">→</text>
+<rect x="398" y="185" width="130" height="38" rx="8" fill="#ffffff" stroke="#d7e3ea"/>
+<text x="463" y="209" class="lab" text-anchor="middle">I²C bus</text>
+<text x="541" y="210" class="num" text-anchor="middle">→</text>
+<rect x="563" y="185" width="130" height="38" rx="8" fill="#ffffff" stroke="#d7e3ea"/>
+<text x="628" y="209" class="lab" text-anchor="middle">Buffer</text>
+<text x="706" y="210" class="num" text-anchor="middle">→</text>
+<rect x="733" y="185" width="130" height="38" rx="8" fill="#ffffff" stroke="#d7e3ea"/>
+<text x="798" y="209" class="lab" text-anchor="middle">Timestamp</text>
+<text x="60" y="283" class="lab">Round duration (ms) · 20-ms period budget</text>
+<text x="64" y="342" class="lab">4 sensors</text>
+<rect x="244" y="308" width="715" height="50" rx="8" fill="#f1f5f8" stroke="#d7e3ea"/>
+<rect x="244" y="308" width="246" height="50" rx="2" fill="#007b78" stroke="#007b78"/>
+<text x="495.96000000000004" y="340" class="num">8.6 ms</text>
+<text x="64" y="439" class="lab">10 sensors</text>
+<rect x="244" y="405" width="715" height="50" rx="8" fill="#f1f5f8" stroke="#d7e3ea"/>
+<rect x="244" y="405" width="615" height="50" rx="2" fill="#b94c4c" stroke="#b94c4c"/>
+<text x="864.9" y="437" class="num">21.5 ms</text>
+<line x1="816.0" y1="303" x2="816.0" y2="465" stroke="#b94c4c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="811.0" y="483" class="sub" text-anchor="end">20-ms limit</text>
+</svg>

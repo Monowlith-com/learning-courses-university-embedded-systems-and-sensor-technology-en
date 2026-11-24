@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Current budget with retries" xml:lang="en"> <title>Current budget with retries</title> <desc>Average current bars at 75.93 and 161.18 microamps, next to four-cycle-phase table.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif} .big{font-size:24px;font-weight:700;fill:#1c2b42}.sub{font-size:17px;fill:#596b7b}.lab{font-size:18px;fill:#1c2b42}.num{font-size:20px;font-weight:700;fill:#175c97}</style>
+<text x="44" y="60" class="big">Current budget with retries</text>
+<text x="44" y="93" class="sub">Synthetic calculation model · not a hardware measurement</text>
+<rect x="44" y="133" width="868" height="132" rx="8" fill="#eaf2f8" stroke="#d7e3ea"/>
+<text x="66" y="170" class="lab">Sensor</text>
+<text x="66" y="210" class="num">0.10 s</text>
+<text x="66" y="242" class="sub">8 mA</text>
+<text x="279" y="170" class="lab">Transmit</text>
+<text x="279" y="210" class="num">0.04 s</text>
+<text x="279" y="242" class="sub">40 mA</text>
+<text x="492" y="170" class="lab">ACK</text>
+<text x="492" y="210" class="num">0.08 s</text>
+<text x="492" y="242" class="sub">12 mA</text>
+<text x="705" y="170" class="lab">Sleep</text>
+<text x="705" y="210" class="num">59.78 s</text>
+<text x="705" y="242" class="sub">0.02 mA</text>
+<text x="58" y="328" class="lab">Average current over 60 s</text>
+<text x="58" y="385" class="lab">No retry</text>
+<rect x="305" y="354" width="440" height="50" rx="8" fill="#ecf1f5" stroke="#d7e3ea"/>
+<rect x="305" y="354" width="185.60666666666668" height="50" rx="2" fill="#007b78" stroke="#007b78"/>
+<text x="854" y="385" class="num" text-anchor="end">75.93 µA</text>
+<text x="58" y="475" class="lab">Two retries</text>
+<rect x="305" y="444" width="440" height="50" rx="8" fill="#ecf1f5" stroke="#d7e3ea"/>
+<rect x="305" y="444" width="393.99555555555554" height="50" rx="2" fill="#b94c4c" stroke="#b94c4c"/>
+<text x="854" y="475" class="num" text-anchor="end">161.18 µA</text>
+<text x="59" y="554" class="sub">Each extra attempt replaces 0.12 s sleep</text>
+</svg>

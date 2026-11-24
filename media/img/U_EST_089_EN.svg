@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Offset, mean, and median" xml:lang="en"> <title>Offset, mean, and median</title> <desc>Five sample values, four at ten and one at fifty; lines for median ten, mean eighteen, and the flagged outlier.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="40" y="53" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="bold" fill="#1b2936" text-anchor="start">Offset, mean, and median</text>
+<text x="40" y="85" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Synthetic series [10, 10, 50, 10, 10]</text>
+<line x1="40" y1="104" x2="925" y2="104" stroke="#d5dfe5" stroke-width="2"/>
+<line x1="110" y1="492" x2="894" y2="492" stroke="#1b2936" stroke-width="2"/>
+<line x1="110" y1="492" x2="110" y2="173" stroke="#1b2936" stroke-width="2"/>
+<line x1="185" y1="492" x2="185" y2="422.0" stroke="#255daa" stroke-width="7"/>
+<circle cx="185.0" cy="422.0" r="8" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<text x="185" y="519" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="middle">0</text>
+<line x1="329" y1="492" x2="329" y2="422.0" stroke="#255daa" stroke-width="7"/>
+<circle cx="329.0" cy="422.0" r="8" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<text x="329" y="519" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="middle">1</text>
+<line x1="473" y1="492" x2="473" y2="210.0" stroke="#b85f20" stroke-width="7"/>
+<circle cx="473.0" cy="210.0" r="8" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<text x="473" y="519" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="middle">2</text>
+<line x1="617" y1="492" x2="617" y2="422.0" stroke="#255daa" stroke-width="7"/>
+<circle cx="617.0" cy="422.0" r="8" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<text x="617" y="519" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="middle">3</text>
+<line x1="761" y1="492" x2="761" y2="422.0" stroke="#255daa" stroke-width="7"/>
+<circle cx="761.0" cy="422.0" r="8" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<text x="761" y="519" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="middle">4</text>
+<line x1="116" y1="422.0" x2="858" y2="422.0" stroke="#08796e" stroke-width="2" stroke-dasharray="8,6"/>
+<line x1="116" y1="379.6" x2="858" y2="379.6" stroke="#b85f20" stroke-width="2" stroke-dasharray="5,6"/>
+<text x="768" y="449.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" fill="#08796e" text-anchor="start">Median = 10</text>
+<text x="768" y="370.6" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" fill="#a9571d" text-anchor="start">Mean = 18</text>
+<text x="487" y="192.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="bold" fill="#b85f20" text-anchor="middle">Flagged</text>
+<text x="119" y="563" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Unit: arbitrary sensor units; raw samples remain stored</text>
+</svg>

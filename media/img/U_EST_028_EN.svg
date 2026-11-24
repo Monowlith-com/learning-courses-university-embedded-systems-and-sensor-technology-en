@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Hardware timers: count, capture, compare" xml:lang="en">
+<title>Hardware timers: count, capture, compare</title><desc>A 48-megahertz input clock passes through divide-by-48 to a one-megahertz counter with update events, a capture register, and a PWM output.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="54" y="60" fill="#17202b" text-anchor="start" font-size="29" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Hardware timers: count, capture, compare</text>
+<text x="54" y="99" fill="#596b7b" text-anchor="start" font-size="18" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">Hypothetical timer with a 48-MHz input clock</text>
+<line x1="54" y1="124" x2="906" y2="124" stroke="#c6ccd4" stroke-width="2"/>
+<rect x="65" y="215" width="208" height="114" rx="12" fill="#ffffff" stroke="#366d9a" stroke-width="2"/>
+<rect x="354" y="215" width="206" height="114" rx="12" fill="#ffffff" stroke="#077e79" stroke-width="2"/>
+<rect x="640" y="215" width="253" height="114" rx="12" fill="#ffffff" stroke="#077e79" stroke-width="2"/>
+<text x="169" y="255" fill="#17202b" text-anchor="middle" font-size="27" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">48 MHz</text>
+<text x="169" y="295" fill="#596b7b" text-anchor="middle" font-size="18" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">Input clock</text>
+<text x="457" y="256" fill="#17202b" text-anchor="middle" font-size="26" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">PSC = 47</text>
+<text x="457" y="293" fill="#596b7b" text-anchor="middle" font-size="20" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">÷ 48</text>
+<text x="767" y="256" fill="#17202b" text-anchor="middle" font-size="27" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">1 MHz</text>
+<text x="767" y="293" fill="#596b7b" text-anchor="middle" font-size="19" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">1 µs / tick</text>
+<line x1="275" y1="272" x2="346" y2="272" stroke="#596b7b" stroke-width="3"/><path d="M336,266 L346,272 L336,278" stroke="#596b7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="564" y1="272" x2="632" y2="272" stroke="#596b7b" stroke-width="3"/><path d="M622,266 L632,272 L622,278" stroke="#596b7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="71" y="407" width="241" height="89" rx="12" fill="#ffffff" stroke="#366d9a" stroke-width="2"/>
+<text x="191" y="444" fill="#366d9a" text-anchor="middle" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">ARR = 999</text>
+<rect x="353" y="407" width="241" height="89" rx="12" fill="#ffffff" stroke="#077e79" stroke-width="2"/>
+<text x="473" y="444" fill="#077e79" text-anchor="middle" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Capture Δ = 200</text>
+<rect x="649" y="407" width="241" height="89" rx="12" fill="#ffffff" stroke="#ad6c28" stroke-width="2"/>
+<text x="769" y="444" fill="#ad6c28" text-anchor="middle" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">PWM 250 / 1000</text>
+<text x="191" y="469" fill="#17202b" text-anchor="middle" font-size="24" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">1 ms</text>
+<text x="474" y="469" fill="#17202b" text-anchor="middle" font-size="24" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">200 µs</text>
+<text x="770" y="469" fill="#17202b" text-anchor="middle" font-size="24" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">25 %</text>
+<line x1="766" y1="333" x2="766" y2="378" stroke="#596b7b" stroke-width="3"/><path d="M760,368 L766,378 L772,368" stroke="#596b7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190" y1="376" x2="766" y2="376" stroke="#c6ccd4" stroke-width="2"/>
+<line x1="190" y1="376" x2="190" y2="400" stroke="#c6ccd4" stroke-width="2"/>
+<line x1="474" y1="376" x2="474" y2="400" stroke="#c6ccd4" stroke-width="2"/>
+<text x="480" y="545" fill="#596b7b" text-anchor="middle" font-size="19" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">f = 1000 Hz  ·  Capture f = 5000 Hz</text>
+</svg>

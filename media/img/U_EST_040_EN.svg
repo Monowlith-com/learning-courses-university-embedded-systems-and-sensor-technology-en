@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" aria-label="Configuration Management and Reproducible Builds" xml:lang="en"> <title id="t">Configuration Management and Reproducible Builds</title> <desc id="d">Source code, build preset, dependencies, compiler and controlled timestamps feed an artifact; an independent second build is compared by hash.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+
+
+<style>text{font-family:Arial,DejaVu Sans,sans-serif;fill:#1f2937} .h{font-size:25px;font-weight:bold} .s{font-size:16px} .b{font-size:20px;font-weight:bold} .n{font-size:14px} .box{fill:#fff;stroke:#315b7a;stroke-width:2} .muted{stroke:#8196a7;stroke-width:1.5} .line{stroke:#315b7a;stroke-width:2.4;fill:none;marker-end:url(#arr)} .dash{stroke:#777;stroke-width:2;fill:none;stroke-dasharray:7 6} .ok{fill:#e7f4ea;stroke:#3d7a5a;stroke-width:2} .bad{fill:#fff0ec;stroke:#b36b58;stroke-width:2}</style>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#315b7a"/></marker></defs>
+<text x="34" y="50" class="h">Configuration Management and Reproducible Builds</text>
+<path d="M34 70 H926" class="muted"/>
+<rect x="40" y="120" width="210" height="65" rx="9" class="box"/>
+<text x="145.0" y="159.5" font-size="19" text-anchor="middle">Source</text>
+<rect x="268" y="120" width="210" height="65" rx="9" class="box"/>
+<text x="373.0" y="159.5" font-size="19" text-anchor="middle">Configuration</text>
+<rect x="496" y="120" width="210" height="65" rx="9" class="box"/>
+<text x="601.0" y="159.5" font-size="19" text-anchor="middle">Toolchain</text>
+<rect x="724" y="120" width="210" height="65" rx="9" class="box"/>
+<text x="829.0" y="159.5" font-size="19" text-anchor="middle">Environment</text>
+<path d="M145 185 L480 250" class="line"/>
+<path d="M373 185 L480 250" class="line"/>
+<path d="M601 185 L480 250" class="line"/>
+<path d="M829 185 L480 250" class="line"/>
+<rect x="330" y="250" width="300" height="75" rx="9" class="box"/>
+<text x="480.0" y="282.5" font-size="19" text-anchor="middle">Fixed inputs</text>
+<text x="480.0" y="306.5" font-size="15" text-anchor="middle">Revision + settings</text>
+<path d="M395 325 L250 375" class="line"/>
+<path d="M565 325 L710 375" class="line"/>
+<rect x="110" y="375" width="280" height="66" rx="9" class="box"/>
+<text x="250.0" y="415.0" font-size="19" text-anchor="middle">Independent build A</text>
+<rect x="570" y="375" width="280" height="66" rx="9" class="box"/>
+<text x="710.0" y="415.0" font-size="19" text-anchor="middle">Independent build B</text>
+<path d="M250 441 L250 480" class="line"/>
+<path d="M710 441 L710 480" class="line"/>
+<rect x="110" y="480" width="280" height="65" rx="9" class="ok"/>
+<text x="250.0" y="507.5" font-size="19" text-anchor="middle">Artifact hash A</text>
+<text x="250.0" y="531.5" font-size="15" text-anchor="middle">SHA-256</text>
+<rect x="570" y="480" width="280" height="65" rx="9" class="ok"/>
+<text x="710.0" y="507.5" font-size="19" text-anchor="middle">Artifact hash B</text>
+<text x="710.0" y="531.5" font-size="15" text-anchor="middle">SHA-256</text>
+<text x="480" y="574" text-anchor="middle" class="s">A == B? Compare binary outputs</text>
+</svg>

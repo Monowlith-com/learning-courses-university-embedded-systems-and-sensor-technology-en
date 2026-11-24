@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Bit masks and register values" xml:lang="en"><title>Bit masks and register values</title><desc>An eight-bit register diagram shows the mask for bit 2 and the input and output values for OR, AND with inverted mask, and bit testing.</desc>
+
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="56" y="60" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="700" fill="#17202b">Bit masks and register values</text>
+<text x="56" y="102" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536173">Eight bit positions • example value 0x28</text>
+<path d="M56 128 H904" stroke="#d3d8df" stroke-width="2"/>
+<text x="60" y="185" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#17202b">Position</text>
+<text x="287" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">7</text>
+<text x="361" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">6</text>
+<text x="435" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">5</text>
+<text x="509" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">4</text>
+<text x="583" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">3</text>
+<text x="657" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">2</text>
+<text x="731" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">1</text>
+<text x="805" y="185" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">0</text>
+<text x="58" y="264" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17202b">Input  0x28</text>
+<rect x="250" y="230" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="281" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="324" y="230" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="355" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="398" y="230" width="62" height="56" rx="6" fill="#e6f5f3" stroke="#117b75" stroke-width="2"/>
+<text x="429" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">1</text>
+<rect x="472" y="230" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="503" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="546" y="230" width="62" height="56" rx="6" fill="#e6f5f3" stroke="#117b75" stroke-width="2"/>
+<text x="577" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">1</text>
+<rect x="620" y="230" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="651" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="694" y="230" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="725" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="768" y="230" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="799" y="267" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<text x="58" y="336" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17202b">Mask  0x04</text>
+<rect x="250" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="281" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="324" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="355" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="398" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="429" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="472" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="503" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="546" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="577" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="620" y="302" width="62" height="56" rx="6" fill="#e6f5f3" stroke="#117b75" stroke-width="2"/>
+<text x="651" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">1</text>
+<rect x="694" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="725" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="768" y="302" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="799" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<text x="58" y="427" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#17202b">Result  0x2C</text>
+<rect x="250" y="393" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="281" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="324" y="393" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="355" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="398" y="393" width="62" height="56" rx="6" fill="#e6f5f3" stroke="#117b75" stroke-width="2"/>
+<text x="429" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">1</text>
+<rect x="472" y="393" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="503" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="546" y="393" width="62" height="56" rx="6" fill="#e6f5f3" stroke="#117b75" stroke-width="2"/>
+<text x="577" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">1</text>
+<rect x="620" y="393" width="62" height="56" rx="6" fill="#e6f5f3" stroke="#117b75" stroke-width="2"/>
+<text x="651" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">1</text>
+<rect x="694" y="393" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="725" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<rect x="768" y="393" width="62" height="56" rx="6" fill="#ffffff" stroke="#b7c1cd" stroke-width="2"/>
+<text x="799" y="430" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#17202b">0</text>
+<line x1="640" y1="358" x2="640" y2="385" stroke="#117b75" stroke-width="3" />
+<path d="M 633.54 372.58 L 640.00 385.00 L 646.46 372.58" fill="none" stroke="#117b75" stroke-width="3" stroke-linejoin="round"/>
+<text x="614" y="355" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#117b75">OR</text>
+<text x="60" y="515" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#17202b">OR sets masked bits; AND with the inverted mask clears them.</text>
+</svg>

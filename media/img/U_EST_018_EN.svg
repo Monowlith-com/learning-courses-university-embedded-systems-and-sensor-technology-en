@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="550px" version="1.1" viewBox="0 0 1000 550" width="1000px" aria-label="GPIO: registers to a terminal" role="img" xml:lang="en"><title>GPIO: registers to a terminal</title><desc>CPU accesses DIR, OUT, and IN through a bus; a pin multiplexer and electrical input/output stage connect to a terminal that may be linked to an external sensor.</desc>
+
+  <defs/>
+  <rect fill="#FFFFFF" height="550" width="1000" x="0" y="0"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="bold" x="38" y="50">GPIO: registers to a terminal</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" x="38" y="82">Register addresses and semantics are teaching-only</text>
+  <line stroke="#C9D1D9" stroke-width="1.4" x1="38" x2="961" y1="103" y2="103"/>
+  <rect fill="#EAF2F9" height="110" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="141" x="35" y="203"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="105.5" y="242">CPU</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="105.5" y="269">Load / Store</text>
+  <rect fill="#EAF2F9" height="110" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="140" x="216" y="203"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="286.0" y="242">Bus</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="286.0" y="269">Data bus</text>
+  <rect fill="#E8F4EF" height="226" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="194" x="396" y="147"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="493.0" y="186">Register</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="493.0" y="213">DIR   +0x00</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="493.0" y="236">OUT  +0x04</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="493.0" y="259">IN      +0x08</text>
+  <rect fill="#F8F1E8" height="110" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="154" x="630" y="203"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="707.0" y="242">Pin-Mux</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="707.0" y="269">GPIO / alternate</text>
+  <rect fill="#F8F1E8" height="110" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="142" x="822" y="203"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="893.0" y="242">Pin</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="893.0" y="269">Input/output</text>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="178" x2="211" y1="260" y2="260"/>
+  <polygon fill="#1E609A" points="222.0,260.0 202.69946464764777,265.57683717391416 202.69946464764777,254.42316282608584"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="359" x2="391" y1="260" y2="260"/>
+  <polygon fill="#1E609A" points="402.0,260.0 382.6994646476478,265.57683717391416 382.6994646476478,254.42316282608584"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="593" x2="625" y1="260" y2="260"/>
+  <polygon fill="#1E609A" points="636.0,260.0 616.6994646476478,265.57683717391416 616.6994646476478,254.42316282608584"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="788" x2="817" y1="260" y2="260"/>
+  <polygon fill="#1E609A" points="828.0,260.0 808.6994646476478,265.57683717391416 808.6994646476478,254.42316282608584"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="394" y="401">Register behavior and pin voltage are device-dependent.</text>
+  <rect fill="#F7F8F9" height="45" rx="8" ry="8" stroke="#CCD4DD" width="925" x="38" y="465"/>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="62" y="493">Datasheet: levels, current limits, pinout</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="548" y="493">Reference manual: register bits</text>
+</svg>

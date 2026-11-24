@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Quantization and effective resolution" xml:lang="en"> <title>Quantization and effective resolution</title> <desc>Staircase transfer curve with continuous input voltage, discrete output codes and one marked quantization step.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36" y="48" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#18212c" font-weight="bold" text-anchor="start">Quantization and effective resolution</text>
+<text x="36" y="80" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#536579" font-weight="normal" text-anchor="start">Idealized 12-bit model; magnified part of the code space below</text>
+<line x1="36" y1="98" x2="925" y2="98" stroke="#d4dce3" stroke-width="2"/>
+<text x="54" y="145" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="bold" text-anchor="start">Magnified local staircase</text>
+<line x1="80" y1="451" x2="610" y2="451" stroke="#18212c" stroke-width="2"/>
+<line x1="80" y1="451" x2="80" y2="178" stroke="#18212c" stroke-width="2"/>
+<text x="545" y="485" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#536579" font-weight="normal" text-anchor="start">Input V</text>
+<text x="90" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#536579" font-weight="normal" text-anchor="start">Code</text>
+<line x1="120" y1="397" x2="203" y2="397" stroke="#235aa8" stroke-width="4"/>
+<text x="146" y="385" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#235aa8" font-weight="normal" text-anchor="start">2046</text>
+<line x1="203" y1="354" x2="286" y2="354" stroke="#235aa8" stroke-width="4"/>
+<line x1="203" y1="397" x2="203" y2="354" stroke="#235aa8" stroke-width="2" stroke-dasharray="5,5"/>
+<text x="229" y="342" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#235aa8" font-weight="normal" text-anchor="start">2047</text>
+<line x1="286" y1="311" x2="369" y2="311" stroke="#235aa8" stroke-width="4"/>
+<line x1="286" y1="354" x2="286" y2="311" stroke="#235aa8" stroke-width="2" stroke-dasharray="5,5"/>
+<text x="312" y="299" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#235aa8" font-weight="normal" text-anchor="start">2048</text>
+<line x1="369" y1="268" x2="452" y2="268" stroke="#235aa8" stroke-width="4"/>
+<line x1="369" y1="311" x2="369" y2="268" stroke="#235aa8" stroke-width="2" stroke-dasharray="5,5"/>
+<text x="395" y="256" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#235aa8" font-weight="normal" text-anchor="start">2049</text>
+<line x1="452" y1="225" x2="535" y2="225" stroke="#235aa8" stroke-width="4"/>
+<line x1="452" y1="268" x2="452" y2="225" stroke="#235aa8" stroke-width="2" stroke-dasharray="5,5"/>
+<text x="478" y="213" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#235aa8" font-weight="normal" text-anchor="start">2050</text>
+<line x1="535" y1="182" x2="618" y2="182" stroke="#235aa8" stroke-width="4"/>
+<line x1="535" y1="225" x2="535" y2="182" stroke="#235aa8" stroke-width="2" stroke-dasharray="5,5"/>
+<text x="561" y="170" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#235aa8" font-weight="normal" text-anchor="start">2051</text>
+<line x1="120" y1="445" x2="120" y2="455" stroke="#536579" stroke-width="1.5"/>
+<line x1="203" y1="445" x2="203" y2="455" stroke="#536579" stroke-width="1.5"/>
+<line x1="286" y1="445" x2="286" y2="455" stroke="#536579" stroke-width="1.5"/>
+<line x1="369" y1="445" x2="369" y2="455" stroke="#536579" stroke-width="1.5"/>
+<line x1="452" y1="445" x2="452" y2="455" stroke="#536579" stroke-width="1.5"/>
+<line x1="535" y1="445" x2="535" y2="455" stroke="#536579" stroke-width="1.5"/>
+<line x1="618" y1="445" x2="618" y2="455" stroke="#536579" stroke-width="1.5"/>
+<circle cx="327.5" cy="311" r="6" fill="#087a72" stroke="#ffffff" stroke-width="1.4"/>
+<text x="107" y="536" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#536579" font-weight="normal" text-anchor="start">One step = Δ; mark: bin midpoint</text>
+<rect x="650" y="182" width="263" height="253" fill="#f3f7f9" stroke="#d4dce3" stroke-width="2" rx="5"/>
+<text x="668" y="223" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#536579" font-weight="normal" text-anchor="start">Number of codes</text>
+<text x="679" y="264" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" fill="#18212c" font-weight="bold" text-anchor="start">2¹² = 4096</text>
+<line x1="669" y1="292" x2="898" y2="292" stroke="#d4dce3" stroke-width="1"/>
+<text x="668" y="327" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#536579" font-weight="normal" text-anchor="start">Step size</text>
+<text x="674" y="362" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#087a72" font-weight="bold" text-anchor="start">3.3 V / 4096</text>
+<text x="680" y="399" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" fill="#087a72" font-weight="normal" text-anchor="start">≈ 0.806 mV</text>
+<text x="674" y="482" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#b75e20" font-weight="normal" text-anchor="start">ENOB requires SINAD</text>
+</svg>

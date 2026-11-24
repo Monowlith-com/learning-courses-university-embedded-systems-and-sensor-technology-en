@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Interrupt priority and execution time" xml:lang="en">
+<title>Interrupt priority and execution time</title><desc>The low-priority ISR begins at zero, pauses at 40 microseconds while a high-priority ISR runs for 20 microseconds, then resumes until 120 microseconds.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="54" y="60" fill="#17202b" text-anchor="start" font-size="29" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Interrupt priority and execution time</text>
+<text x="54" y="99" fill="#596b7b" text-anchor="start" font-size="18" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">Idealized single-core model with zero entry/exit overhead</text>
+<line x1="54" y1="124" x2="906" y2="124" stroke="#c6ccd4" stroke-width="2"/>
+<line x1="156.0" y1="198" x2="156.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="156.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">0</text>
+<line x1="256.0" y1="198" x2="256.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="256.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">20</text>
+<line x1="356.0" y1="198" x2="356.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="356.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">40</text>
+<line x1="456.0" y1="198" x2="456.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="456.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">60</text>
+<line x1="556.0" y1="198" x2="556.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="556.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">80</text>
+<line x1="656.0" y1="198" x2="656.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="656.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">100</text>
+<line x1="756.0" y1="198" x2="756.0" y2="470" stroke="#e1e6ed" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="756.0" y="491" fill="#596b7b" text-anchor="middle" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">120</text>
+<text x="817" y="492" fill="#596b7b" text-anchor="start" font-size="18" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">µs</text>
+<text x="55" y="247" fill="#17202b" text-anchor="start" font-size="22" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Low</text>
+<text x="55" y="366" fill="#17202b" text-anchor="start" font-size="22" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">High</text>
+<rect x="156" y="210" width="200.0" height="73" rx="6" fill="#edf8f6" stroke="#077e79" stroke-width="2"/>
+<rect x="456.0" y="210" width="300.0" height="73" rx="6" fill="#edf8f6" stroke="#077e79" stroke-width="2"/>
+<rect x="356.0" y="328" width="100.0" height="73" rx="6" fill="#fff5e8" stroke="#ad6c28" stroke-width="2"/>
+<text x="256.0" y="253" fill="#077e79" text-anchor="middle" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">40 µs</text>
+<text x="606.0" y="253" fill="#077e79" text-anchor="middle" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">60 µs</text>
+<text x="406.0" y="370" fill="#ad6c28" text-anchor="middle" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">20 µs</text>
+<text x="420" y="530" fill="#077e79" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">100 µs CPU time</text>
+<text x="720" y="530" fill="#9a6024" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">120 µs finish</text>
+</svg>

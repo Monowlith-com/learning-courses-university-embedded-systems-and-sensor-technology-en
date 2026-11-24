@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Differential signal and shared reference" xml:lang="en"> <title>Differential signal and shared reference</title> <desc>Two bridge output nodes feed an instrumentation amplifier; excitation also supplies the reference path.</desc>
+  
+
+<rect width="960" height="600" fill="#fff"/>
+<text x="40" y="52" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#18212c" font-weight="bold" text-anchor="start">Differential signal and shared reference</text>
+<text x="40" y="83" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526173" font-weight="normal" text-anchor="start">Ratiometric arithmetic with hypothetical values</text>
+<line x1="40" y1="103" x2="920" y2="103" stroke="#c2cbd1" stroke-width="1.5"/>
+<text x="52" y="156" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#087a72" font-weight="bold" text-anchor="start">Bridge output</text>
+<polygon points="225,207 335,305 225,404 116,305" fill="#fff" stroke="#18212c" stroke-width="3"/>
+<line x1="225" y1="207" x2="225" y2="169" stroke="#18212c" stroke-width="3"/>
+<rect x="186" y="171" width="78" height="31" rx="2" fill="#ffffff"/>
+<text x="225" y="193" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="normal" text-anchor="middle">3.3 V</text>
+<line x1="225" y1="404" x2="225" y2="455" stroke="#18212c" stroke-width="3"/>
+<text x="225" y="481" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#526173" font-weight="normal" text-anchor="middle">0 V</text>
+<circle cx="116" cy="305" r="6" fill="#235aa8" stroke="#235aa8" stroke-width="2.5"/>
+<circle cx="335" cy="305" r="6" fill="#bd6726" stroke="#bd6726" stroke-width="2.5"/>
+<text x="87" y="295" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#235aa8" font-weight="normal" text-anchor="start">V−</text>
+<text x="347" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#a45a21" font-weight="normal" text-anchor="start">V+</text>
+<rect x="408" y="236" width="185" height="138" rx="6" fill="#f7fafb" stroke="#18212c" stroke-width="2"/>
+<text x="500" y="273" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#18212c" font-weight="normal" text-anchor="middle">Instrumentation</text>
+<text x="500" y="302" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#18212c" font-weight="normal" text-anchor="middle">amplifier</text>
+<text x="500" y="342" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#087a72" font-weight="normal" text-anchor="middle">G = 300</text>
+<line x1="335" y1="305" x2="408" y2="265" stroke="#bd6726" stroke-width="3"/>
+<line x1="116" y1="305" x2="408" y2="341" stroke="#235aa8" stroke-width="3"/>
+<line x1="593" y1="305" x2="666" y2="305" stroke="#087a72" stroke-width="3"/>
+<rect x="666" y="235" width="215" height="142" rx="6" fill="#fcfcfc" stroke="#18212c" stroke-width="2"/>
+<text x="771" y="274" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" fill="#087a72" font-weight="bold" text-anchor="middle">ADC</text>
+<text x="771" y="309" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" fill="#18212c" font-weight="normal" text-anchor="middle">1.98 V</text>
+<text x="771" y="341" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#526173" font-weight="normal" text-anchor="middle">1.98 / 3.3 = 0.6</text>
+<line x1="225" y1="169" x2="771" y2="169" stroke="#087a72" stroke-width="2"/>
+<line x1="771" y1="169" x2="771" y2="235" stroke="#087a72" stroke-width="2"/>
+<text x="527" y="154" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#087a72" font-weight="normal" text-anchor="middle">Shared reference</text>
+<text x="50" y="547" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#526173" font-weight="normal" text-anchor="start">Differential 6.6 mV · common mode ≠ signal</text>
+<text x="40" y="585" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#526173" font-weight="normal" text-anchor="start">Fictional parameters · Not hardware-validated</text>
+</svg>

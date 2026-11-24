@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Compiler, linker, and memory" xml:lang="en"><title>Compiler, linker, and memory</title><desc>Source files and object files feed a linker; flash contains text, rodata, and initial data values, while RAM contains data, bss, and stack. An arrow marks initialization copying.</desc>
+
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="56" y="60" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="700" fill="#17202b">Compiler, linker, and memory</text>
+<text x="56" y="102" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536173">Conceptual bare-metal memory model</text>
+<path d="M56 128 H904" stroke="#d3d8df" stroke-width="2"/>
+<rect x="56" y="223" width="165" height="100" rx="14" fill="#ffffff" stroke="#a1adba" stroke-width="2"/>
+<text x="138.5" y="278" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17202b">C / C++</text>
+<rect x="251" y="223" width="170" height="100" rx="14" fill="#ffffff" stroke="#a1adba" stroke-width="2"/>
+<text x="336.0" y="278" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17202b">Object file</text>
+<rect x="452" y="223" width="148" height="100" rx="14" fill="#ffffff" stroke="#a1adba" stroke-width="2"/>
+<text x="526.0" y="278" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17202b">Linker</text>
+<line x1="221" y1="273" x2="247" y2="273" stroke="#44566d" stroke-width="3" />
+<path d="M 234.58 279.46 L 247.00 273.00 L 234.58 266.54" fill="none" stroke="#44566d" stroke-width="3" stroke-linejoin="round"/>
+<line x1="421" y1="273" x2="448" y2="273" stroke="#44566d" stroke-width="3" />
+<path d="M 435.58 279.46 L 448.00 273.00 L 435.58 266.54" fill="none" stroke="#44566d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="654" y="178" width="254" height="154" rx="14" fill="#ffffff" stroke="#117b75" stroke-width="2"/>
+<text x="781" y="207" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17202b">Flash</text>
+<text x="781" y="246" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">.text  |  .rodata</text>
+<text x="781" y="282" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">.data initializers</text>
+<rect x="654" y="380" width="254" height="140" rx="14" fill="#ffffff" stroke="#7d97b6" stroke-width="2"/>
+<text x="781" y="409" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17202b">RAM</text>
+<text x="781" y="446" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">.data  |  .bss</text>
+<text x="781" y="480" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#17202b">Stack</text>
+<line x1="602" y1="268" x2="646" y2="250" stroke="#44566d" stroke-width="3" />
+<path d="M 636.95 260.69 L 646.00 250.00 L 632.06 248.72" fill="none" stroke="#44566d" stroke-width="3" stroke-linejoin="round"/>
+<line x1="781" y1="337" x2="781" y2="373" stroke="#117b75" stroke-width="3" />
+<path d="M 774.54 360.58 L 781.00 373.00 L 787.46 360.58" fill="none" stroke="#117b75" stroke-width="3" stroke-linejoin="round"/>
+<text x="804" y="359" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#117b75">Copy</text>
+<text x="58" y="474" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#17202b">Budget both separately</text>
+<text x="58" y="513" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#17202b">Flash: 17 / 32 KiB</text>
+<text x="309" y="513" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#17202b">RAM: 6.5 / 8 KiB</text>
+</svg>

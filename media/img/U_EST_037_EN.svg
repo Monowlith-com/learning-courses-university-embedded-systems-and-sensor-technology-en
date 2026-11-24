@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" aria-label="State Machines and Event-Driven Structure" xml:lang="en"> <title id="t">State Machines and Event-Driven Structure</title> <desc id="d">Four states connected by directed BOOT, START, SAMPLE_OK, TIMEOUT and RESET transitions; unexpected events do not change state.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+
+
+<style>text{font-family:Arial,DejaVu Sans,sans-serif;fill:#1f2937} .h{font-size:25px;font-weight:bold} .s{font-size:16px} .b{font-size:20px;font-weight:bold} .n{font-size:14px} .box{fill:#fff;stroke:#315b7a;stroke-width:2} .muted{stroke:#8196a7;stroke-width:1.5} .line{stroke:#315b7a;stroke-width:2.4;fill:none;marker-end:url(#arr)} .dash{stroke:#777;stroke-width:2;fill:none;stroke-dasharray:7 6} .ok{fill:#e7f4ea;stroke:#3d7a5a;stroke-width:2} .bad{fill:#fff0ec;stroke:#b36b58;stroke-width:2}</style>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#315b7a"/></marker></defs>
+<text x="34" y="50" class="h">State Machines and Event-Driven Structure</text>
+<path d="M34 70 H926" class="muted"/>
+<rect x="80" y="160" width="250" height="100" rx="9" class="box"/>
+<text x="205.0" y="205.0" font-size="19" text-anchor="middle">OFF</text>
+<text x="205.0" y="229.0" font-size="15" text-anchor="middle">OFF</text>
+<rect x="630" y="160" width="250" height="100" rx="9" class="box"/>
+<text x="755.0" y="205.0" font-size="19" text-anchor="middle">READY</text>
+<text x="755.0" y="229.0" font-size="15" text-anchor="middle">Idle</text>
+<rect x="630" y="360" width="250" height="100" rx="9" class="box"/>
+<text x="755.0" y="405.0" font-size="19" text-anchor="middle">SAMPLING</text>
+<text x="755.0" y="429.0" font-size="15" text-anchor="middle">Measurement pending</text>
+<rect x="80" y="360" width="250" height="100" rx="9" class="box"/>
+<text x="205.0" y="405.0" font-size="19" text-anchor="middle">FAULT</text>
+<text x="205.0" y="429.0" font-size="15" text-anchor="middle">Error locked</text>
+<path d="M330 205 L630 205" class="line"/>
+<text x="480" y="190" text-anchor="middle" class="s">BOOT</text>
+<path d="M752 260 L752 360" class="line"/>
+<text x="807" y="324" text-anchor="middle" class="s">START</text>
+<path d="M655 360 L655 260" class="line"/>
+<text x="580" y="310" text-anchor="middle" class="s">SAMPLE_OK</text>
+<path d="M630 409 L330 409" class="line"/>
+<text x="480" y="392" text-anchor="middle" class="s">TIMEOUT</text>
+<path d="M200 360 L200 260" class="line"/>
+<text x="140" y="318" text-anchor="middle" class="s">RESET</text>
+<text x="480" y="520" text-anchor="middle" class="s">Other events: state unchanged</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" aria-label="Error Signaling and Recovery" xml:lang="en"> <title id="t">Error Signaling and Recovery</title> <desc id="d">Result categories OK, BUSY, INVALID and TIMEOUT route an attempt to success, immediate abort, or at most two retries.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+
+
+<style>text{font-family:Arial,DejaVu Sans,sans-serif;fill:#1f2937} .h{font-size:25px;font-weight:bold} .s{font-size:16px} .b{font-size:20px;font-weight:bold} .n{font-size:14px} .box{fill:#fff;stroke:#315b7a;stroke-width:2} .muted{stroke:#8196a7;stroke-width:1.5} .line{stroke:#315b7a;stroke-width:2.4;fill:none;marker-end:url(#arr)} .dash{stroke:#777;stroke-width:2;fill:none;stroke-dasharray:7 6} .ok{fill:#e7f4ea;stroke:#3d7a5a;stroke-width:2} .bad{fill:#fff0ec;stroke:#b36b58;stroke-width:2}</style>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#315b7a"/></marker></defs>
+<text x="34" y="50" class="h">Error Signaling and Recovery</text>
+<path d="M34 70 H926" class="muted"/>
+<rect x="355" y="105" width="250" height="85" rx="9" class="box"/>
+<text x="480.0" y="142.5" font-size="19" text-anchor="middle">Start attempt</text>
+<text x="480.0" y="166.5" font-size="15" text-anchor="middle">max. 3</text>
+<path d="M480 190 L480 225" class="line"/>
+<rect x="335" y="230" width="290" height="90" rx="9" class="box"/>
+<text x="480.0" y="270.0" font-size="19" text-anchor="middle">Inspect response</text>
+<text x="480.0" y="294.0" font-size="15" text-anchor="middle">OK / BUSY / INVALID</text>
+<path d="M335 265 L160 265" class="line"/>
+<rect x="30" y="225" width="125" height="80" rx="9" class="ok"/>
+<text x="92.5" y="260.0" font-size="19" text-anchor="middle">OK</text>
+<text x="92.5" y="284.0" font-size="15" text-anchor="middle">Success</text>
+<path d="M625 265 L805 265" class="line"/>
+<rect x="805" y="225" width="125" height="80" rx="9" class="bad"/>
+<text x="867.5" y="260.0" font-size="19" text-anchor="middle">INVALID</text>
+<text x="867.5" y="284.0" font-size="15" text-anchor="middle">Abort</text>
+<path d="M480 320 L480 355" class="line"/>
+<rect x="325" y="355" width="310" height="90" rx="9" class="box"/>
+<text x="480.0" y="395.0" font-size="19" text-anchor="middle">BUSY</text>
+<text x="480.0" y="419.0" font-size="15" text-anchor="middle">Count &lt; 3</text>
+<path d="M355 400 L240 400" class="line"/>
+<path d="M240 400 L240 150" class="line"/>
+<path d="M240 150 L355 150" class="line"/>
+<path d="M625 400 L775 400" class="line"/>
+<rect x="775" y="355" width="165" height="90" rx="9" class="bad"/>
+<text x="857.5" y="395.0" font-size="19" text-anchor="middle">Limit 3</text>
+<text x="857.5" y="419.0" font-size="15" text-anchor="middle">TIMEOUT</text>
+<text x="480" y="540" text-anchor="middle" class="s">Count attempts; no physical timing</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="550px" version="1.1" viewBox="0 0 1000 550" width="1000px" aria-label="From requirement to technical review" role="img" xml:lang="en"><title>From requirement to technical review</title><desc>A requirement and full part identification lead to datasheet and reference manual review; errata and revision are checked next, unresolved items are marked, and an evidence record is assembled.</desc>
+
+  <defs/>
+  <rect fill="#FFFFFF" height="550" width="1000" x="0" y="0"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="bold" x="38" y="50">From requirement to technical review</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" x="38" y="82">Keep source evidence and outstanding checks separate</text>
+  <line stroke="#C9D1D9" stroke-width="1.4" x1="38" x2="961" y1="103" y2="103"/>
+  <rect fill="#EAF2F9" height="145" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="179" x="28" y="177"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="117.5" y="216">Requirement</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="117.5" y="243">Function / limit</text>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="208" x2="221" y1="246" y2="246"/>
+  <polygon fill="#1E609A" points="232.0,246.0 212.69946464764777,251.57683717391416 212.69946464764777,240.42316282608584"/>
+  <rect fill="#EAF2F9" height="145" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="179" x="226" y="177"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="315.5" y="216">Part ID</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="315.5" y="243">Package / revision</text>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="406" x2="419" y1="246" y2="246"/>
+  <polygon fill="#1E609A" points="430.0,246.0 410.6994646476478,251.57683717391416 410.6994646476478,240.42316282608584"/>
+  <rect fill="#E8F4EF" height="145" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="179" x="424" y="177"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="513.5" y="216">Documents</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="513.5" y="243">Datasheet / RM</text>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="604" x2="617" y1="246" y2="246"/>
+  <polygon fill="#1E609A" points="628.0,246.0 608.6994646476478,251.57683717391416 608.6994646476478,240.42316282608584"/>
+  <rect fill="#E8F4EF" height="145" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="179" x="622" y="177"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="711.5" y="216">Errata</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="711.5" y="243">Revision scope</text>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="802" x2="815" y1="246" y2="246"/>
+  <polygon fill="#1E609A" points="826.0,246.0 806.6994646476478,251.57683717391416 806.6994646476478,240.42316282608584"/>
+  <rect fill="#F8F1E8" height="145" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="179" x="820" y="177"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="909.5" y="216">Evidence</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="909.5" y="243">Section + test</text>
+  <rect fill="#F7F8F9" height="89" rx="12" ry="12" stroke="#BEC9D3" stroke-width="2" width="900" x="48" y="387"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="start" x="80" y="421">Outcome:</text>
+  <text fill="#227664" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="210" y="421">supported</text>
+  <text fill="#9C6228" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="403" y="421">open</text>
+  <text fill="#9B3C42" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="575" y="421">not met</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" x="80" y="451">A documentation review alone does not approve any physical product.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Complementary correction: scalar model" xml:lang="en"> <title>Complementary correction: scalar model</title> <desc>Block flow: predicted 10.1 degrees from initial 10 and angular rate, reference 11 degrees, weights 0.8 and 0.2, fused result 10.28 degrees.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36.0" y="47.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Complementary correction: scalar model</text>
+<text x="36.0" y="82.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Illustrative weights; no tested IMU system</text>
+<line x1="36.0" y1="104.0" x2="924.0" y2="104.0" stroke="#dbe3e9" stroke-width="2"/>
+<rect x="46" y="134" width="400" height="348" rx="10" fill="#f3f7fb" stroke="#dbe3e9" stroke-width="1.5"/>
+<text x="61.0" y="165.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Short-term prediction</text>
+<rect x="74" y="202" width="341" height="90" rx="10" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="92.0" y="236.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Previous angle: 10.0°</text>
+<text x="92.0" y="270.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">ω = 1.0°/s  ·  Δt = 0.1 s</text>
+<line x1="242.0" y1="295.0" x2="242.0" y2="340.0" stroke="#285eac" stroke-width="3"/>
+<line x1="242.0" y1="340.0" x2="236.5" y2="329.4" stroke="#285eac" stroke-width="3"/>
+<line x1="242.0" y1="340.0" x2="247.5" y2="329.4" stroke="#285eac" stroke-width="3"/>
+<rect x="87" y="347" width="317" height="86" rx="10" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="246.0" y="381.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Prediction</text>
+<text x="246.0" y="409.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">10.1°</text>
+<rect x="482" y="134" width="428" height="348" rx="10" fill="#f3f7fb" stroke="#dbe3e9" stroke-width="1.5"/>
+<text x="497.0" y="165.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Weighted correction</text>
+<rect x="505" y="204" width="376" height="81" rx="10" fill="white" stroke="#096d69" stroke-width="1.5"/>
+<text x="693.0" y="236.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Reference inclination</text>
+<text x="693.0" y="266.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">11.0°</text>
+<text x="693.0" y="335.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">0.8 × 10.1° + 0.2 × 11.0°</text>
+<line x1="694.0" y1="344.0" x2="694.0" y2="371.0" stroke="#096d69" stroke-width="3"/>
+<line x1="694.0" y1="371.0" x2="688.5" y2="360.4" stroke="#096d69" stroke-width="3"/>
+<line x1="694.0" y1="371.0" x2="699.5" y2="360.4" stroke="#096d69" stroke-width="3"/>
+<rect x="534" y="381" width="325" height="73" rx="10" fill="#e6f3ee" stroke="#096d69" stroke-width="1.5"/>
+<text x="697.0" y="425.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">10.28°</text>
+<text x="48.0" y="539.0" fill="#a6453f" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Risk: linear acceleration can distort reference inclination</text>
+</svg>

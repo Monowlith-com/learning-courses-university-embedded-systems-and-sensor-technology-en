@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Noise contributions in a measurement chain" xml:lang="en"> <title>Noise contributions in a measurement chain</title> <desc>Bars for resistor noise, amplifier noise, and combined RMS noise; offset shown separately.</desc>
+  
+
+<rect width="960" height="600" fill="#fff"/>
+<text x="40" y="52" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#18212c" font-weight="bold" text-anchor="start">Noise contributions in a measurement chain</text>
+<text x="40" y="83" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526173" font-weight="normal" text-anchor="start">Independent white noise sources; RMS</text>
+<line x1="40" y1="103" x2="920" y2="103" stroke="#c2cbd1" stroke-width="1.5"/>
+<text x="53" y="152" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#087a72" font-weight="bold" text-anchor="start">RMS values in µV</text>
+<text x="54" y="229" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="normal" text-anchor="start">Resistor</text>
+<rect x="235" y="199" width="515" height="36" rx="4" fill="#f3f5f7" stroke="#d9dfe4" stroke-width="2"/>
+<rect x="235" y="199" width="262" height="36" rx="2" fill="#235aa8" stroke="#235aa8" stroke-width="2"/>
+<text x="771" y="227" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#18212c" font-weight="normal" text-anchor="start">0.407</text>
+<text x="54" y="329" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="normal" text-anchor="start">Amplifier</text>
+<rect x="235" y="299" width="515" height="36" rx="4" fill="#f3f5f7" stroke="#d9dfe4" stroke-width="2"/>
+<rect x="235" y="299" width="406" height="36" rx="2" fill="#bd6726" stroke="#bd6726" stroke-width="2"/>
+<text x="771" y="327" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#18212c" font-weight="normal" text-anchor="start">0.632</text>
+<text x="54" y="429" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="normal" text-anchor="start">RSS total</text>
+<rect x="235" y="399" width="515" height="36" rx="4" fill="#f3f5f7" stroke="#d9dfe4" stroke-width="2"/>
+<rect x="235" y="399" width="484" height="36" rx="2" fill="#087a72" stroke="#087a72" stroke-width="2"/>
+<text x="771" y="427" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#18212c" font-weight="normal" text-anchor="start">0.752</text>
+<line x1="55" y1="487" x2="896" y2="487" stroke="#c7ced4" stroke-width="1.5"/>
+<text x="53" y="527" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#a45a21" font-weight="normal" text-anchor="start">Systematic offset: account separately</text>
+<text x="53" y="563" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#526173" font-weight="normal" text-anchor="start">u = √(uR² + uA²)</text>
+<text x="40" y="585" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#526173" font-weight="normal" text-anchor="start">Fictional parameters · Not hardware-validated</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Comparing fictional candidates" xml:lang="en"> <title>Comparing fictional candidates</title> <desc>Comparison chart of requirements and fictional candidates A and B for range, bandwidth, noise, current, and a schematic data buffer.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="480" y="55" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#173047" text-anchor="middle" font-weight="bold">Comparing fictional candidates</text>
+<text x="480" y="86" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#506577" text-anchor="middle" font-weight="normal">Threshold evaluation, not hardware qualification</text>
+<line x1="42" y1="108" x2="918" y2="108" stroke="#d7e4eb" stroke-width="2" />
+<rect x="40" y="144" width="885" height="64" rx="8" fill="#dfeef2" stroke="#3475a3" stroke-width="2"/>
+<text x="68" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="start" font-weight="bold">Parameter</text>
+<text x="400" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Requirement</text>
+<text x="635" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Candidate A</text>
+<text x="836" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Candidate B</text>
+<rect x="40" y="221" width="885" height="56" rx="7" fill="#f3f8fa" stroke="#d8e5e9" stroke-width="2"/>
+<text x="68" y="257" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="start" font-weight="bold">Range</text>
+<text x="400" y="257" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">≥ ±1.5 g</text>
+<text x="635" y="257" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">±2 g</text>
+<text x="836" y="257" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">±4 g</text>
+<rect x="40" y="285" width="885" height="56" rx="7" fill="#ffffff" stroke="#d8e5e9" stroke-width="2"/>
+<text x="68" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="start" font-weight="bold">Bandwidth</text>
+<text x="400" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">≥ 40 Hz</text>
+<text x="635" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">50 Hz</text>
+<text x="836" y="321" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">80 Hz</text>
+<rect x="40" y="349" width="885" height="56" rx="7" fill="#f3f8fa" stroke="#d8e5e9" stroke-width="2"/>
+<text x="68" y="385" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="start" font-weight="bold">RMS noise</text>
+<text x="400" y="385" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">≤ 20 mg</text>
+<text x="635" y="385" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">7.07 mg</text>
+<text x="836" y="385" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#b43b37" text-anchor="middle" font-weight="normal">26.83 mg</text>
+<rect x="40" y="413" width="885" height="56" rx="7" fill="#ffffff" stroke="#d8e5e9" stroke-width="2"/>
+<text x="68" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="start" font-weight="bold">Mean current</text>
+<text x="400" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">≤ 50 µA</text>
+<text x="635" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">35 µA</text>
+<text x="836" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#173047" text-anchor="middle" font-weight="normal">15 µA</text>
+<rect x="75" y="505" width="810" height="56" rx="14" fill="#eff6f5" stroke="#087d86" stroke-width="2"/>
+<text x="480" y="540" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#173047" text-anchor="middle" font-weight="bold">Buffer</text>
+<text x="658" y="540" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#087d86" text-anchor="middle" font-weight="bold">1200 B/s   ≤   2048 B</text>
+</svg>

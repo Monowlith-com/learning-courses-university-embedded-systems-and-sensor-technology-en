@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Validated digital signal chain" xml:lang="en"> <title>Validated digital signal chain</title> <desc>Block diagram with raw sample, validation, offset subtraction, IIR state, and output; rejection branch for invalid readings.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="40" y="53" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="bold" fill="#1b2936" text-anchor="start">Validated digital signal chain</text>
+<text x="40" y="85" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Host simulation only · hypothetical raw values</text>
+<line x1="40" y1="104" x2="925" y2="104" stroke="#d5dfe5" stroke-width="2"/>
+<rect x="26" y="203" width="165" height="83" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="108.5" y="251.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">Raw input</text>
+<rect x="215" y="203" width="165" height="83" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="297.5" y="251.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">Range check</text>
+<rect x="404" y="203" width="165" height="83" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="486.5" y="251.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">Offset −100</text>
+<rect x="593" y="203" width="165" height="83" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="675.5" y="251.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">IIR 0.5</text>
+<rect x="782" y="203" width="165" height="83" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="864.5" y="251.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">Output</text>
+<line x1="191" y1="246" x2="215" y2="246" stroke="#255daa" stroke-width="3"/>
+<line x1="380" y1="246" x2="404" y2="246" stroke="#255daa" stroke-width="3"/>
+<line x1="569" y1="246" x2="593" y2="246" stroke="#255daa" stroke-width="3"/>
+<line x1="758" y1="246" x2="782" y2="246" stroke="#255daa" stroke-width="3"/>
+<line x1="297" y1="287" x2="297" y2="364" stroke="#b85f20" stroke-width="3"/>
+<rect x="209" y="364" width="218" height="72" rx="12" fill="#fff2e9" stroke="#b85f20" stroke-width="2"/>
+<text x="318.0" y="407.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#b85f20" text-anchor="middle">Reject + flag</text>
+<text x="43" y="497" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="bold" fill="#1b2936" text-anchor="start">Test sequence</text>
+<text x="210" y="497" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="normal" fill="#255daa" text-anchor="start">100  →  104  →  999  →  104</text>
+<text x="211" y="537" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="start">Outputs 0, 2, invalid, 3</text>
+<text x="34" y="579" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Invalid samples leave the filter state unchanged.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Wireless delay and deadline" xml:lang="en"> <title>Wireless delay and deadline</title> <desc>Normal bar 30 ms; retry bar 75 ms; deadline marker 50 ms.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif} .big{font-size:24px;font-weight:700;fill:#1c2b42}.sub{font-size:17px;fill:#596b7b}.lab{font-size:18px;fill:#1c2b42}.num{font-size:20px;font-weight:700;fill:#175c97}</style>
+<text x="44" y="60" class="big">Wireless delay and deadline</text>
+<text x="44" y="93" class="sub">Synthetic calculation model · not a hardware measurement</text>
+<text x="55" y="150" class="num">Normal path: 30 ms</text>
+<rect x="63" y="178" width="36" height="76" rx="3" fill="#007b78" stroke="#007b78"/>
+<text x="81.0" y="221" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+<rect x="101" y="178" width="60" height="76" rx="3" fill="#007b78" stroke="#007b78"/>
+<text x="131.0" y="221" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text>
+<rect x="163" y="178" width="84" height="76" rx="3" fill="#007b78" stroke="#007b78"/>
+<text x="205.0" y="221" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">7</text>
+<rect x="249" y="178" width="72" height="76" rx="3" fill="#175c97" stroke="#175c97"/>
+<text x="285.0" y="221" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">6</text>
+<rect x="323" y="178" width="108" height="76" rx="3" fill="#007b78" stroke="#007b78"/>
+<text x="377.0" y="221" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">9</text>
+<text x="58" y="282" class="sub">3 ms · Sensor</text>
+<text x="218" y="282" class="sub">5 ms · Queue</text>
+<text x="378" y="282" class="sub">7 ms · Access</text>
+<text x="538" y="282" class="sub">6 ms · Radio</text>
+<text x="698" y="282" class="sub">9 ms · Gateway</text>
+<text x="55" y="321" class="num">With retry: 75 ms</text>
+<rect x="63" y="341" width="360" height="64" rx="3" fill="#175c97" stroke="#175c97"/>
+<rect x="425" y="341" width="540" height="64" rx="3" fill="#b94c4c" stroke="#b94c4c"/>
+<text x="243" y="378" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">30 ms</text>
+<text x="690" y="378" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">+45 ms retry</text>
+<line x1="663" y1="165" x2="663" y2="452" stroke="#b94c4c" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="658" y="473" class="sub" text-anchor="end">50-ms deadline</text>
+<text x="56" y="538" class="sub">ACK/arrival ≠ on-time application acceptance</text>
+</svg>

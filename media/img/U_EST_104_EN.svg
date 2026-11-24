@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Clock offset and drift" xml:lang="en"> <title>Clock offset and drift</title> <desc>Two clock pairs 0/12 ms and 60000/60024 ms; 12-ms offset plus 12-ms accumulated drift.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif} .big{font-size:24px;font-weight:700;fill:#1c2b42}.sub{font-size:17px;fill:#596b7b}.lab{font-size:18px;fill:#1c2b42}.num{font-size:20px;font-weight:700;fill:#175c97}</style>
+<text x="44" y="60" class="big">Clock offset and drift</text>
+<text x="44" y="93" class="sub">Synthetic calculation model · not a hardware measurement</text>
+<rect x="53" y="135" width="854" height="180" rx="8" fill="#eaf2f8" stroke="#d7e3ea"/>
+<text x="76" y="180" class="lab">Reference (ms)</text>
+<text x="328" y="180" class="num">0</text>
+<text x="651" y="180" class="num">60000</text>
+<text x="76" y="235" class="lab">Node (ms)</text>
+<text x="328" y="235" class="num">12</text>
+<text x="651" y="235" class="num">60024</text>
+<line x1="300" y1="192" x2="780" y2="192" stroke="#175c97" stroke-width="2" />
+<line x1="300" y1="247" x2="780" y2="247" stroke="#007b78" stroke-width="2" />
+<text x="65" y="367" class="lab">Initial offset</text>
+<text x="320" y="367" class="num">+12 ms</text>
+<text x="65" y="417" class="lab">Drift over 60 s</text>
+<text x="320" y="417" class="num">+12 ms</text>
+<line x1="75" y1="440" x2="870" y2="440" stroke="#596b7b" stroke-width="2" />
+<text x="65" y="495" class="lab">Total offset after 60 s</text>
+<text x="610" y="495" class="num">24 ms</text>
+<text x="65" y="552" class="sub">Linear +200 ppm model · no measured synchronization</text>
+</svg>

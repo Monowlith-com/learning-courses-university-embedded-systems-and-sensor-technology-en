@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d" aria-label="Testable Firmware Interfaces" xml:lang="en"> <title id="t">Testable Firmware Interfaces</title> <desc id="d">The sampling service accesses either fake sensor and clock or later hardware implementations via function pointers, with three test paths on the right.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+
+
+<style>text{font-family:Arial,DejaVu Sans,sans-serif;fill:#1f2937} .h{font-size:25px;font-weight:bold} .s{font-size:16px} .b{font-size:20px;font-weight:bold} .n{font-size:14px} .box{fill:#fff;stroke:#315b7a;stroke-width:2} .muted{stroke:#8196a7;stroke-width:1.5} .line{stroke:#315b7a;stroke-width:2.4;fill:none;marker-end:url(#arr)} .dash{stroke:#777;stroke-width:2;fill:none;stroke-dasharray:7 6} .ok{fill:#e7f4ea;stroke:#3d7a5a;stroke-width:2} .bad{fill:#fff0ec;stroke:#b36b58;stroke-width:2}</style>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#315b7a"/></marker></defs>
+<text x="34" y="50" class="h">Testable Firmware Interfaces</text>
+<path d="M34 70 H926" class="muted"/>
+<rect x="65" y="225" width="275" height="155" rx="9" class="box"/>
+<text x="202.5" y="297.5" font-size="19" text-anchor="middle">Sampling service</text>
+<text x="202.5" y="321.5" font-size="15" text-anchor="middle">sample_before(...)</text>
+<rect x="440" y="130" width="220" height="105" rx="9" class="box"/>
+<text x="550.0" y="177.5" font-size="19" text-anchor="middle">Fake clock</text>
+<text x="550.0" y="201.5" font-size="15" text-anchor="middle">clock_ms()</text>
+<rect x="440" y="350" width="220" height="105" rx="9" class="box"/>
+<text x="550.0" y="397.5" font-size="19" text-anchor="middle">Fake sensor</text>
+<text x="550.0" y="421.5" font-size="15" text-anchor="middle">sample()</text>
+<path d="M340 265 L440 183" class="line"/>
+<path d="M340 331 L440 400" class="line"/>
+<rect x="745" y="130" width="175" height="85" rx="9" class="ok"/>
+<text x="832.5" y="167.5" font-size="19" text-anchor="middle">49 &lt; 50 ms</text>
+<text x="832.5" y="191.5" font-size="15" text-anchor="middle">OK</text>
+<rect x="745" y="252" width="175" height="85" rx="9" class="bad"/>
+<text x="832.5" y="289.5" font-size="19" text-anchor="middle">50 = 50 ms</text>
+<text x="832.5" y="313.5" font-size="15" text-anchor="middle">Deadline</text>
+<rect x="745" y="374" width="175" height="85" rx="9" class="bad"/>
+<text x="832.5" y="411.5" font-size="19" text-anchor="middle">Sensor fail</text>
+<text x="832.5" y="435.5" font-size="15" text-anchor="middle">-1</text>
+<path d="M660 183 L745 170" class="line"/>
+<path d="M660 400 L745 417" class="line"/>
+<text x="480" y="543" text-anchor="middle" class="s">Replaceable: clock and sensor</text>
+</svg>

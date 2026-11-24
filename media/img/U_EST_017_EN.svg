@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="550px" version="1.1" viewBox="0 0 1000 550" width="1000px" aria-label="Address space and memory regions" role="img" xml:lang="en"><title>Address space and memory regions</title><desc>Three separate address bands: program memory from 0x00000000 to 0x0003FFFF, SRAM from 0x20000000 to 0x2000FFFF, and peripherals from 0x40000000 to 0x40000FFF, with unmapped gaps in between.</desc>
+
+  <defs/>
+  <rect fill="#FFFFFF" height="550" width="1000" x="0" y="0"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="bold" x="38" y="50">Address space and memory regions</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" x="38" y="82">Fictitious regions; address gaps are not to scale</text>
+  <line stroke="#C9D1D9" stroke-width="1.4" x1="38" x2="961" y1="103" y2="103"/>
+  <rect fill="#EAF2F9" height="78" rx="12" ry="12" stroke="#A7B3C1" stroke-width="2" width="900" x="50" y="153"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="start" x="88" y="198">Program memory</text>
+  <text fill="#1E609A" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="390" y="198">0x00000000</text>
+  <text fill="#1E609A" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="615" y="198">0x0003FFFF</text>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" x="858" y="198">256 KiB</text>
+  <rect fill="#E8F4EF" height="78" rx="12" ry="12" stroke="#A7B3C1" stroke-width="2" width="900" x="50" y="257"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="start" x="88" y="302">SRAM</text>
+  <text fill="#1E609A" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="390" y="302">0x20000000</text>
+  <text fill="#1E609A" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="615" y="302">0x2000FFFF</text>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" x="858" y="302">64 KiB</text>
+  <rect fill="#F8F1E8" height="78" rx="12" ry="12" stroke="#A7B3C1" stroke-width="2" width="900" x="50" y="361"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="start" x="88" y="406">Peripherals</text>
+  <text fill="#1E609A" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="390" y="406">0x40000000</text>
+  <text fill="#1E609A" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" text-anchor="start" x="615" y="406">0x40000FFF</text>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" x="858" y="406">4 KiB</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" text-anchor="start" x="391" y="138">Start</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" text-anchor="start" x="615" y="138">End (inclusive)</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" text-anchor="middle" x="858" y="138">Size</text>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="bold" text-anchor="start" x="50" y="478">Last address = start address + byte count − 1</text>
+</svg>

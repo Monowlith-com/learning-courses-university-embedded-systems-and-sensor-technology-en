@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Digital sequence and state equation" xml:lang="en"> <title>Digital sequence and state equation</title> <desc>Block diagram with input sequence x n, weighted branches 0.25 and 0.75, feedback state, and output y n; first four step values below.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="40" y="53" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="bold" fill="#1b2936" text-anchor="start">Digital sequence and state equation</text>
+<text x="40" y="85" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Causal model: y[n] = 0.25 x[n] + 0.75 y[n−1]</text>
+<line x1="40" y1="104" x2="925" y2="104" stroke="#d5dfe5" stroke-width="2"/>
+<rect x="70" y="180" width="185" height="86" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="162.5" y="230.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">x[n]</text>
+<rect x="382" y="180" width="200" height="86" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="482.0" y="230.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">Weight 0.25</text>
+<rect x="722" y="180" width="166" height="86" rx="12" fill="#ecf5f6" stroke="#08796e" stroke-width="2"/>
+<text x="805.0" y="230.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#08796e" text-anchor="middle">y[n]</text>
+<line x1="255" y1="224" x2="382" y2="224" stroke="#255daa" stroke-width="3"/>
+<line x1="582" y1="224" x2="722" y2="224" stroke="#255daa" stroke-width="3"/>
+<rect x="392" y="350" width="190" height="74" rx="12" fill="#fff3e8" stroke="#b85f20" stroke-width="2"/>
+<text x="487.0" y="394.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#b85f20" text-anchor="middle">State 0.75</text>
+<line x1="810" y1="266" x2="810" y2="388" stroke="#b85f20" stroke-width="3"/>
+<line x1="810" y1="388" x2="582" y2="388" stroke="#b85f20" stroke-width="3"/>
+<line x1="488" y1="350" x2="488" y2="266" stroke="#b85f20" stroke-width="3"/>
+<text x="68" y="502" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="bold" fill="#1b2936" text-anchor="start">Step sequence y[n]</text>
+<rect x="325" y="460" width="98" height="58" rx="12" fill="#eff6ff" stroke="#255daa" stroke-width="2"/>
+<text x="374.0" y="496.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#255daa" text-anchor="middle">0.250</text>
+<rect x="467" y="460" width="98" height="58" rx="12" fill="#eff6ff" stroke="#255daa" stroke-width="2"/>
+<text x="516.0" y="496.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#255daa" text-anchor="middle">0.438</text>
+<rect x="609" y="460" width="98" height="58" rx="12" fill="#eff6ff" stroke="#255daa" stroke-width="2"/>
+<text x="658.0" y="496.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#255daa" text-anchor="middle">0.578</text>
+<rect x="751" y="460" width="98" height="58" rx="12" fill="#eff6ff" stroke="#255daa" stroke-width="2"/>
+<text x="800.0" y="496.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" fill="#255daa" text-anchor="middle">0.684</text>
+<text x="65" y="559" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Initial state y[−1] = 0; labels rounded</text>
+</svg>

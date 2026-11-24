@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Validation against an independent reference" xml:lang="en"> <title>Validation against an independent reference</title> <desc>Bar comparison of synthetic RMSE: channel A 1.000, channel B 0.707, fusion 0.354, fusion with common bias 2.031 degrees Celsius, with simulation disclaimer.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36.0" y="47.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Validation against an independent reference</text>
+<text x="36.0" y="82.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Four artificial comparison values; not measurements</text>
+<line x1="36.0" y1="104.0" x2="924.0" y2="104.0" stroke="#dbe3e9" stroke-width="2"/>
+<rect x="46" y="132" width="868" height="384" rx="10" fill="#f3f7fb" stroke="#dbe3e9" stroke-width="1.5"/>
+<text x="61.0" y="163.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">RMSE in °C (four synthetic values)</text>
+<text x="76.0" y="215.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Channel A</text>
+<rect x="278" y="189" width="544" height="38" rx="4" fill="#e8edf2" stroke="#dbe3e9" stroke-width="0"/>
+<rect x="278" y="189" width="247.27272727272725" height="38" rx="4" fill="#285eac" stroke="#285eac" stroke-width="0"/>
+<text x="848.0" y="217.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">1.000</text>
+<text x="76.0" y="294.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Channel B</text>
+<rect x="278" y="268" width="544" height="38" rx="4" fill="#e8edf2" stroke="#dbe3e9" stroke-width="0"/>
+<rect x="278" y="268" width="174.8482222570372" height="38" rx="4" fill="#096d69" stroke="#096d69" stroke-width="0"/>
+<text x="848.0" y="296.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">0.707</text>
+<text x="76.0" y="373.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Fusion</text>
+<rect x="278" y="347" width="544" height="38" rx="4" fill="#e8edf2" stroke="#dbe3e9" stroke-width="0"/>
+<rect x="278" y="347" width="87.4241111285186" height="38" rx="4" fill="#285eac" stroke="#285eac" stroke-width="0"/>
+<text x="848.0" y="375.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">0.354</text>
+<text x="76.0" y="452.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Fusion + bias</text>
+<rect x="278" y="426" width="544" height="38" rx="4" fill="#e8edf2" stroke="#dbe3e9" stroke-width="0"/>
+<rect x="278" y="426" width="502.21328319567755" height="38" rx="4" fill="#a6453f" stroke="#a6453f" stroke-width="0"/>
+<text x="848.0" y="454.0" fill="#a6453f" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">2.031</text>
+<text x="57.0" y="556.0" fill="#a6453f" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Small test sample does not prove real-world improvement</text>
+</svg>

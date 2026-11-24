@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Testable software, pending hardware" xml:lang="en"><title>Testable software, pending hardware</title><desc>A test harness with edge cases and invariants feeds a pure conversion function; the result side distinguishes passing host tests, pending integration, and pending physical sensor tests.</desc>
+
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="56" y="60" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="700" fill="#17202b">Testable software, pending hardware</text>
+<text x="56" y="102" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536173">Idealized 12-bit model: 0 … 4095 ↔ 0 … 3300 mV</text>
+<path d="M56 128 H904" stroke="#d3d8df" stroke-width="2"/>
+<rect x="55" y="218" width="224" height="203" rx="14" fill="#ffffff" stroke="#7d97b6" stroke-width="2"/>
+<text x="167" y="258" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17202b">Test cases</text>
+<text x="167" y="300" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#17202b">0 / 4095</text>
+<text x="167" y="336" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#17202b">2048 / 4096</text>
+<text x="167" y="374" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">Monotonicity</text>
+<line x1="291" y1="315" x2="348" y2="315" stroke="#44566d" stroke-width="3" />
+<path d="M 335.58 321.46 L 348.00 315.00 L 335.58 308.54" fill="none" stroke="#44566d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="358" y="232" width="220" height="170" rx="14" fill="#ffffff" stroke="#117b75" stroke-width="2"/>
+<text x="468" y="280" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17202b">to_mv()</text>
+<text x="468" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">uint32_t → mV</text>
+<text x="468" y="361" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">pure function</text>
+<line x1="588" y1="315" x2="644" y2="315" stroke="#44566d" stroke-width="3" />
+<path d="M 631.58 321.46 L 644.00 315.00 L 631.58 308.54" fill="none" stroke="#44566d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="659" y="201" width="250" height="88" rx="14" fill="#ffffff" stroke="#117b75" stroke-width="2"/>
+<text x="784" y="232" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17202b">Host test</text>
+<text x="784" y="265" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#117b75">passing</text>
+<rect x="659" y="309" width="250" height="81" rx="14" fill="#ffffff" stroke="#bac3cc" stroke-width="2"/>
+<text x="784" y="339" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17202b">Integration</text>
+<text x="784" y="371" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#17202b">pending</text>
+<rect x="659" y="409" width="250" height="81" rx="14" fill="#ffffff" stroke="#bac3cc" stroke-width="2"/>
+<text x="784" y="441" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#17202b">Device measurement</text>
+<text x="784" y="474" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#17202b">pending</text>
+<text x="58" y="534" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#17202b">Digital invariants do not establish calibration.</text>
+</svg>

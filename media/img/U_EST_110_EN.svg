@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Simulation, HIL and evidence" xml:lang="en"> <title>Simulation, HIL and evidence</title> <desc>Evidence progression host test, peripheral simulation, HIL and physical test; eight frames, six accepted, two rejected.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:26px;font-weight:700;fill:#192c42}.sub{font-size:16px;fill:#54677a}.body{font-size:18px;fill:#192c42}.small{font-size:15px;fill:#54677a}.val{font-size:22px;fill:#235f92;font-weight:700}.white{font-size:18px;fill:white;font-weight:700}</style>
+<text x="42" y="59" class="title">Simulation, HIL and evidence</text>
+<line x1="42" y1="81" x2="917" y2="81" stroke="#d8e1e8" stroke-width="2"/>
+<text x="42" y="108" class="sub">Invented teaching data – not physical measurement or product approval</text>
+<rect x="46" y="161" width="204" height="86" rx="8" fill="#e7f1f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="148" y="195" class="body" text-anchor="middle">Host test</text>
+<text x="148" y="223" class="small" text-anchor="middle">C11 logic</text>
+<text x="259" y="212" class="val" text-anchor="middle">→</text>
+<rect x="271" y="161" width="204" height="86" rx="8" fill="#e7f1f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="373" y="195" class="body" text-anchor="middle">Peripheral model</text>
+<text x="373" y="223" class="small" text-anchor="middle">virtual devices</text>
+<text x="484" y="212" class="val" text-anchor="middle">→</text>
+<rect x="496" y="161" width="204" height="86" rx="8" fill="#eef5ef" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="598" y="195" class="body" text-anchor="middle">HIL</text>
+<text x="598" y="223" class="small" text-anchor="middle">physical board</text>
+<text x="709" y="212" class="val" text-anchor="middle">→</text>
+<rect x="721" y="161" width="204" height="86" rx="8" fill="#e7f1f7" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="823" y="195" class="body" text-anchor="middle">Laboratory</text>
+<text x="823" y="223" class="small" text-anchor="middle">EMC/measurement</text>
+<text x="53" y="294" class="body">Deterministic test with 8 invented frames</text>
+<rect x="59" y="326" width="96" height="72" rx="8" fill="#007e76" stroke="#007e76" stroke-width="1.5"/>
+<text x="107" y="355" class="white" text-anchor="middle">0</text>
+<text x="107" y="382" class="white" text-anchor="middle">ok</text>
+<rect x="167" y="326" width="96" height="72" rx="8" fill="#007e76" stroke="#007e76" stroke-width="1.5"/>
+<text x="215" y="355" class="white" text-anchor="middle">1</text>
+<text x="215" y="382" class="white" text-anchor="middle">ok</text>
+<rect x="275" y="326" width="96" height="72" rx="8" fill="#007e76" stroke="#007e76" stroke-width="1.5"/>
+<text x="323" y="355" class="white" text-anchor="middle">2</text>
+<text x="323" y="382" class="white" text-anchor="middle">ok</text>
+<rect x="383" y="326" width="96" height="72" rx="8" fill="#bd4d49" stroke="#bd4d49" stroke-width="1.5"/>
+<text x="431" y="355" class="white" text-anchor="middle">3</text>
+<text x="431" y="382" class="white" text-anchor="middle">crc</text>
+<rect x="491" y="326" width="96" height="72" rx="8" fill="#007e76" stroke="#007e76" stroke-width="1.5"/>
+<text x="539" y="355" class="white" text-anchor="middle">4</text>
+<text x="539" y="382" class="white" text-anchor="middle">ok</text>
+<rect x="599" y="326" width="96" height="72" rx="8" fill="#007e76" stroke="#007e76" stroke-width="1.5"/>
+<text x="647" y="355" class="white" text-anchor="middle">5</text>
+<text x="647" y="382" class="white" text-anchor="middle">ok</text>
+<rect x="707" y="326" width="96" height="72" rx="8" fill="#bd4d49" stroke="#bd4d49" stroke-width="1.5"/>
+<text x="755" y="355" class="white" text-anchor="middle">6</text>
+<text x="755" y="382" class="white" text-anchor="middle">late</text>
+<rect x="815" y="326" width="96" height="72" rx="8" fill="#007e76" stroke="#007e76" stroke-width="1.5"/>
+<text x="863" y="355" class="white" text-anchor="middle">7</text>
+<text x="863" y="382" class="white" text-anchor="middle">ok</text>
+<rect x="58" y="445" width="845" height="70" rx="8" fill="#f5f7fa" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="138" y="490" class="body">Accepted</text>
+<text x="278" y="490" class="val">6</text>
+<text x="394" y="490" class="body">CRC</text>
+<text x="486" y="490" class="val">1</text>
+<text x="624" y="490" class="body">Late</text>
+<text x="757" y="490" class="val">1</text>
+<text x="56" y="556" class="small">Host-only execution; not physical HIL</text>
+</svg>

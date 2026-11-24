@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Anatomy of a documented measurement result" xml:lang="en"> <title>Anatomy of a documented measurement result</title> <desc>Schematic measurement report showing temperature 25.40 plus/minus 0.22 degrees Celsius, contributions 0.05, 0.08 and 0.06, factor k 2, and separate reference and release-status fields.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="35.0" y="49.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start">Anatomy of a documented measurement result</text>
+<text x="35.0" y="84.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Synthetic report; neither calibration certificate nor approval</text>
+<line x1="35.0" y1="102.0" x2="925.0" y2="102.0" stroke="#d9e2e8" stroke-width="2"/>
+<rect x="77" y="129" width="808" height="427" rx="11" fill="#f3f7fb" stroke="#d9e2e8" stroke-width="1.5"/>
+<text x="94.0" y="159.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Measurement record — simulation only</text>
+<rect x="104" y="188" width="754" height="62" rx="9" fill="white" stroke="#096d69" stroke-width="1.5"/>
+<text x="119.0" y="212.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Measurand: steady temperature at model location</text>
+<text x="119.0" y="240.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start">T = (25.40 ± 0.22) °C</text>
+<text x="114.0" y="295.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Standard uncertainties</text>
+<rect x="114" y="312" width="224" height="53" rx="9" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="126.0" y="345.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">uA = 0.05 °C</text>
+<rect x="352" y="312" width="224" height="53" rx="9" fill="white" stroke="#096d69" stroke-width="1.5"/>
+<text x="364.0" y="345.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">uRef = 0.08 °C</text>
+<rect x="594" y="312" width="224" height="53" rx="9" fill="white" stroke="#ba6425" stroke-width="1.5"/>
+<text x="606.0" y="345.0" fill="#a65921" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">uEnv = 0.06 °C</text>
+<text x="117.0" y="402.0" fill="#1b2936" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">uc = √0.0125 = 0.1118 °C       U = 2uc = 0.2236 °C</text>
+<line x1="108.0" y1="424.0" x2="849.0" y2="424.0" stroke="#d9e2e8" stroke-width="2"/>
+<text x="116.0" y="456.0" fill="#a6453f" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Reference evidence: absent (hypothetical)</text>
+<text x="116.0" y="487.0" fill="#a6453f" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Approval: none · Coverage: not established</text>
+<text x="116.0" y="522.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Model: uncorrelated, k = 2, steady state</text>
+<text x="82.0" y="582.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">No physical measurement or conformity decision</text>
+</svg>

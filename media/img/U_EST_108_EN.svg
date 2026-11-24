@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Boundary cases and fault matrix" xml:lang="en"> <title>Boundary cases and fault matrix</title> <desc>Test matrix for readings -1, 10, 80, 81 and ages 100, 110 milliseconds with expected decisions.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:26px;font-weight:700;fill:#192c42}.sub{font-size:16px;fill:#54677a}.body{font-size:18px;fill:#192c42}.small{font-size:15px;fill:#54677a}.val{font-size:22px;fill:#235f92;font-weight:700}.white{font-size:18px;fill:white;font-weight:700}</style>
+<text x="42" y="59" class="title">Boundary cases and fault matrix</text>
+<line x1="42" y1="81" x2="917" y2="81" stroke="#d8e1e8" stroke-width="2"/>
+<text x="42" y="108" class="sub">Invented teaching data – not physical measurement or product approval</text>
+<text x="53" y="158" class="body">Value range: 10…80 (inclusive)</text>
+<text x="53" y="194" class="body">Maximum data age: 100 ms</text>
+<rect x="50" y="218" width="858" height="48" rx="8" fill="#dceaf3" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="250" class="body" text-anchor="middle">Case</text>
+<text x="318" y="250" class="body" text-anchor="middle">Value</text>
+<text x="550" y="250" class="body" text-anchor="middle">Age (ms)</text>
+<text x="762" y="250" class="body" text-anchor="middle">Expected</text>
+<rect x="51" y="270" width="856" height="40" rx="8" fill="#f6f9fb" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="297" class="body" text-anchor="middle">1</text>
+<text x="318" y="297" class="body" text-anchor="middle">-1</text>
+<text x="550" y="297" class="body" text-anchor="middle">50</text>
+<text x="762" y="297" class="body" text-anchor="middle">Reject</text>
+<circle cx="882" cy="291" r="7" fill="#bd4d49"/>
+<rect x="51" y="312" width="856" height="40" rx="8" fill="#ffffff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="339" class="body" text-anchor="middle">2</text>
+<text x="318" y="339" class="body" text-anchor="middle">10</text>
+<text x="550" y="339" class="body" text-anchor="middle">50</text>
+<text x="762" y="339" class="body" text-anchor="middle">Accept</text>
+<circle cx="882" cy="333" r="7" fill="#157a62"/>
+<rect x="51" y="354" width="856" height="40" rx="8" fill="#f6f9fb" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="381" class="body" text-anchor="middle">3</text>
+<text x="318" y="381" class="body" text-anchor="middle">80</text>
+<text x="550" y="381" class="body" text-anchor="middle">50</text>
+<text x="762" y="381" class="body" text-anchor="middle">Accept</text>
+<circle cx="882" cy="375" r="7" fill="#157a62"/>
+<rect x="51" y="396" width="856" height="40" rx="8" fill="#ffffff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="423" class="body" text-anchor="middle">4</text>
+<text x="318" y="423" class="body" text-anchor="middle">81</text>
+<text x="550" y="423" class="body" text-anchor="middle">50</text>
+<text x="762" y="423" class="body" text-anchor="middle">Reject</text>
+<circle cx="882" cy="417" r="7" fill="#bd4d49"/>
+<rect x="51" y="438" width="856" height="40" rx="8" fill="#f6f9fb" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="465" class="body" text-anchor="middle">5</text>
+<text x="318" y="465" class="body" text-anchor="middle">50</text>
+<text x="550" y="465" class="body" text-anchor="middle">100</text>
+<text x="762" y="465" class="body" text-anchor="middle">Accept</text>
+<circle cx="882" cy="459" r="7" fill="#157a62"/>
+<rect x="51" y="480" width="856" height="40" rx="8" fill="#ffffff" stroke="#d3e0e9" stroke-width="1.5"/>
+<text x="100" y="507" class="body" text-anchor="middle">6</text>
+<text x="318" y="507" class="body" text-anchor="middle">50</text>
+<text x="550" y="507" class="body" text-anchor="middle">110</text>
+<text x="762" y="507" class="body" text-anchor="middle">Reject</text>
+<circle cx="882" cy="501" r="7" fill="#bd4d49"/>
+<text x="56" y="571" class="small">No claim about sensor calibration or physical hardware</text>
+</svg>

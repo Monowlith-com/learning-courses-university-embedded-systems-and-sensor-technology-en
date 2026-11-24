@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Kalman filter: one correction step" xml:lang="en"> <title>Kalman filter: one correction step</title> <desc>Scalar Kalman loop: prior prediction 10 and P minus 4, measurement 12 and R 1, innovation 2, gain 0.8, corrected state 11.6 and P plus 0.8.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36.0" y="47.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Kalman filter: one correction step</text>
+<text x="36.0" y="82.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Numerical model with specified prior and measurement</text>
+<line x1="36.0" y1="104.0" x2="924.0" y2="104.0" stroke="#dbe3e9" stroke-width="2"/>
+<rect x="40" y="137" width="879" height="355" rx="10" fill="#f3f7fb" stroke="#dbe3e9" stroke-width="1.5"/>
+<text x="55.0" y="168.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Prediction → innovation → gain → correction</text>
+<rect x="61" y="194" width="175" height="115" rx="10" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="74.0" y="224.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Prior</text>
+<text x="148.5" y="272.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">x⁻=10.0; P⁻=4.0</text>
+<rect x="267" y="194" width="170" height="115" rx="10" fill="white" stroke="#b76424" stroke-width="1.5"/>
+<text x="280.0" y="224.0" fill="#a55a20" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Observation</text>
+<text x="352.0" y="272.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">z=12.0; R=1.0</text>
+<rect x="468" y="194" width="197" height="115" rx="10" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="481.0" y="224.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Innovation</text>
+<text x="566.5" y="272.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">ν=12−10=2.0</text>
+<rect x="697" y="194" width="196" height="115" rx="10" fill="white" stroke="#096d69" stroke-width="1.5"/>
+<text x="710.0" y="224.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Gain</text>
+<text x="795.0" y="272.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">K=4/5=0.8</text>
+<line x1="245.0" y1="251.0" x2="264.0" y2="251.0" stroke="#285eac" stroke-width="3"/>
+<line x1="264.0" y1="251.0" x2="253.4" y2="256.5" stroke="#285eac" stroke-width="3"/>
+<line x1="264.0" y1="251.0" x2="253.4" y2="245.5" stroke="#285eac" stroke-width="3"/>
+<line x1="446.0" y1="251.0" x2="465.0" y2="251.0" stroke="#285eac" stroke-width="3"/>
+<line x1="465.0" y1="251.0" x2="454.4" y2="256.5" stroke="#285eac" stroke-width="3"/>
+<line x1="465.0" y1="251.0" x2="454.4" y2="245.5" stroke="#285eac" stroke-width="3"/>
+<line x1="674.0" y1="251.0" x2="693.0" y2="251.0" stroke="#285eac" stroke-width="3"/>
+<line x1="693.0" y1="251.0" x2="682.4" y2="256.5" stroke="#285eac" stroke-width="3"/>
+<line x1="693.0" y1="251.0" x2="682.4" y2="245.5" stroke="#285eac" stroke-width="3"/>
+<line x1="481.0" y1="324.0" x2="481.0" y2="370.0" stroke="#096d69" stroke-width="3"/>
+<line x1="481.0" y1="370.0" x2="475.5" y2="359.4" stroke="#096d69" stroke-width="3"/>
+<line x1="481.0" y1="370.0" x2="486.5" y2="359.4" stroke="#096d69" stroke-width="3"/>
+<rect x="225" y="385" width="511" height="77" rx="10" fill="#e6f3ee" stroke="#096d69" stroke-width="1.5"/>
+<text x="480.0" y="417.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Posterior state</text>
+<text x="480.0" y="446.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">x⁺ = 11.6 °C    ·    P⁺ = 0.8 °C²</text>
+<text x="44.0" y="543.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">For the next prediction add Q = 0.25 °C² to P⁺</text>
+</svg>

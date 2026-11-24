@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="550px" version="1.1" viewBox="0 0 1000 550" width="1000px" aria-label="Clock tree with separate domains" role="img" xml:lang="en"><title>Clock tree with separate domains</title><desc>A 48-megahertz clock source feeds the assumed system distribution, one branch to a 48-megahertz CPU domain and another through a divide-by-four block to a 12-megahertz peripheral domain; reset and enable are shown separately.</desc>
+
+  <defs/>
+  <rect fill="#FFFFFF" height="550" width="1000" x="0" y="0"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="bold" x="38" y="50">Clock tree with separate domains</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" x="38" y="82">Illustrative frequencies, assuming a stable source</text>
+  <line stroke="#C9D1D9" stroke-width="1.4" x1="38" x2="961" y1="103" y2="103"/>
+  <rect fill="#EAF2F9" height="113" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="215" x="48" y="199"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="155.5" y="238">Clock source</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="155.5" y="265">48 MHz</text>
+  <rect fill="#EAF2F9" height="113" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="207" x="343" y="199"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="446.5" y="238">Distribution</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="446.5" y="265">enabled</text>
+  <rect fill="#E8F4EF" height="106" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="292" x="655" y="131"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="801.0" y="170">CPU domain</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="801.0" y="197">48 MHz</text>
+  <rect fill="#F8F1E8" height="106" rx="13" ry="13" stroke="#A7B3C1" stroke-width="2" width="292" x="655" y="294"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="801.0" y="333">Peripheral domain</text>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" x="801.0" y="360">/4 → 12 MHz</text>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="264" x2="337" y1="257" y2="257"/>
+  <polygon fill="#1E609A" points="348.0,257.0 328.6994646476478,262.57683717391416 328.6994646476478,251.42316282608584"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="553" x2="614" y1="257" y2="257"/>
+  <polygon fill="#1E609A" points="625.0,257.0 605.6994646476478,262.57683717391416 605.6994646476478,251.42316282608584"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="614" x2="614" y1="257" y2="184"/>
+  <polygon fill="#1E609A" points="614.0,173.0 619.5768371739142,192.30053535235223 608.4231628260858,192.30053535235223"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="614" x2="651" y1="184" y2="184"/>
+  <polygon fill="#1E609A" points="662.0,184.0 642.6994646476478,189.57683717391416 642.6994646476478,178.42316282608584"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="614" x2="614" y1="257" y2="349"/>
+  <polygon fill="#1E609A" points="614.0,360.0 608.4231628260858,340.6994646476478 619.5768371739142,340.6994646476478"/>
+  <line stroke="#1E609A" stroke-linecap="round" stroke-width="3" x1="614" x2="651" y1="349" y2="349"/>
+  <polygon fill="#1E609A" points="662.0,349.0 642.6994646476478,354.57683717391416 642.6994646476478,343.42316282608584"/>
+  <text fill="#566779" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" x="48" y="374">Optional PLL before distribution, not modeled here</text>
+  <line stroke="#C5CED7" stroke-dasharray="8,7" stroke-width="1.5" x1="48" x2="942" y1="444" y2="444"/>
+  <text fill="#24364B" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="48" y="476">Reset and clock enable are separate control conditions.</text>
+</svg>

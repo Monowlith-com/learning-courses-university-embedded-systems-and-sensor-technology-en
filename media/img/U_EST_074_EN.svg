@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Cross-axis sensitivity" xml:lang="en"> <title>Cross-axis sensitivity</title> <desc>Axis model combining ax with smaller terms from ay and az into measured channel yx, followed by a correction path.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="480" y="55" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#173047" text-anchor="middle" font-weight="bold">Cross-axis sensitivity</text>
+<text x="480" y="86" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#506577" text-anchor="middle" font-weight="normal">Intended axis + interfering axes + calibration residual</text>
+<line x1="42" y1="108" x2="918" y2="108" stroke="#d7e4eb" stroke-width="2" />
+<rect x="45" y="174" width="240" height="65" rx="14" fill="#f3f6f8" stroke="#3475a3" stroke-width="2"/>
+<text x="165" y="215" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#173047" text-anchor="middle" font-weight="bold">aₓ = 0.50 g</text>
+<line x1="285" y1="207" x2="401" y2="315" stroke="#3475a3" stroke-width="3" /><polygon points="401,315 396.35625892084937,303.84492632073596 389.5420736416609,311.1638660650495" fill="#3475a3"/>
+<text x="345" y="176" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#3475a3" text-anchor="middle" font-weight="normal">× 1</text>
+<rect x="45" y="272" width="240" height="65" rx="14" fill="#f3f6f8" stroke="#3475a3" stroke-width="2"/>
+<text x="165" y="313" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#173047" text-anchor="middle" font-weight="bold">aᵧ = 1.00 g</text>
+<line x1="285" y1="305" x2="401" y2="315" stroke="#a95a09" stroke-width="3" /><polygon points="401,315 390.47008925204074,309.07370439144216 389.61120583051064,319.03675208119154" fill="#a95a09"/>
+<text x="345" y="274" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#a95a09" text-anchor="middle" font-weight="normal">× 0.03</text>
+<rect x="45" y="370" width="240" height="65" rx="14" fill="#f3f6f8" stroke="#3475a3" stroke-width="2"/>
+<text x="165" y="411" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#173047" text-anchor="middle" font-weight="bold">a_z = 0 g</text>
+<line x1="285" y1="403" x2="401" y2="315" stroke="#a95a09" stroke-width="3" /><polygon points="401,315 389.2144636132025,317.66479494060457 395.2583284269448,325.63170764962854" fill="#a95a09"/>
+<text x="345" y="372" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#a95a09" text-anchor="middle" font-weight="normal">× 0.01</text>
+<rect x="415" y="270" width="125" height="91" rx="42" fill="#cdeae9" stroke="#087d86" stroke-width="2"/>
+<text x="477" y="320" font-family="DejaVu Sans,Arial,sans-serif" font-size="35" fill="#173047" text-anchor="middle" font-weight="bold">Σ</text>
+<line x1="540" y1="314" x2="655" y2="314" stroke="#087d86" stroke-width="3" /><polygon points="655,314 644.0,309.0 644.0,319.0" fill="#087d86"/>
+<rect x="657" y="280" width="250" height="70" rx="14" fill="#eaf3f5" stroke="#087d86" stroke-width="2"/>
+<text x="782" y="324" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" fill="#173047" text-anchor="middle" font-weight="bold">yₓ = 0.53 g</text>
+<line x1="784" y1="350" x2="784" y2="418" stroke="#a95a09" stroke-width="3" /><polygon points="784,418 789.0,407.0 779.0,407.0" fill="#a95a09"/>
+<rect x="510" y="438" width="395" height="84" rx="14" fill="#fbf6eb" stroke="#a95a09" stroke-width="2"/>
+<text x="709" y="471" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#173047" text-anchor="middle" font-weight="bold">− 0.03 g  →  0.50 g</text>
+<text x="709" y="498" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#506577" text-anchor="middle" font-weight="normal">uₓ = 0.003 g</text>
+<text x="260" y="553" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#506577" text-anchor="middle" font-weight="normal">Fictional coupling model</text>
+</svg>

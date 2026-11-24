@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Typed register access" xml:lang="en"><title>Typed register access</title><desc>A firmware function uses a typed pointer to access a virtual register model with CTRL and STATUS fields; a boundary separates the host model from a real device.</desc>
+
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="56" y="60" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="700" fill="#17202b">Typed register access</text>
+<text x="56" y="102" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536173">Host model without a physical device address</text>
+<path d="M56 128 H904" stroke="#d3d8df" stroke-width="2"/>
+<rect x="56" y="205" width="236" height="230" rx="14" fill="#ffffff" stroke="#7d97b6" stroke-width="2"/>
+<text x="174" y="253" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17202b">Firmware</text>
+<text x="174" y="302" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">enable_channel()</text>
+<text x="174" y="347" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">Mask: 0x02</text>
+<line x1="299" y1="322" x2="356" y2="322" stroke="#44566d" stroke-width="3" />
+<path d="M 343.58 328.46 L 356.00 322.00 L 343.58 315.54" fill="none" stroke="#44566d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="369" y="193" width="233" height="250" rx="14" fill="#ffffff" stroke="#117b75" stroke-width="2"/>
+<text x="485" y="238" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#17202b">DemoRegs</text>
+<rect x="399" y="269" width="174" height="53" rx="14" fill="#ffffff" stroke="#a1adba" stroke-width="2"/>
+<text x="486" y="303" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">CTRL = 0x02</text>
+<rect x="399" y="348" width="174" height="53" rx="14" fill="#ffffff" stroke="#a1adba" stroke-width="2"/>
+<text x="486" y="382" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#17202b">STATUS = 0</text>
+<line x1="638" y1="185" x2="638" y2="478" stroke="#c56c38" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="650" y="201" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#a45f37">Boundary</text>
+<rect x="689" y="226" width="214" height="199" rx="14" fill="#ffffff" stroke="#bac3cc" stroke-width="2"/>
+<text x="796" y="272" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#17202b">Device</text>
+<text x="796" y="309" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">Not connected</text>
+<text x="796" y="343" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">Register offsets</text>
+<text x="796" y="376" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">unknown</text>
+<text x="56" y="523" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#17202b">volatile ≠ atomic • physical access requires device-register verification</text>
+</svg>

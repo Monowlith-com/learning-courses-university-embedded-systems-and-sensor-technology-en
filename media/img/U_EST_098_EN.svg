@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Inverse-variance weighting and correlation" xml:lang="en"> <title>Inverse-variance weighting and correlation</title> <desc>Left, 22 degrees Celsius with variance 4 and 24 degrees with variance 1; weights 0.2 and 0.8 feed an estimate of 23.6 degrees; right, variance 0.8 without and 1.12 with assumed correlation.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36.0" y="47.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Inverse-variance weighting and correlation</text>
+<text x="36.0" y="82.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Hypothetical independent and correlated errors</text>
+<line x1="36.0" y1="104.0" x2="924.0" y2="104.0" stroke="#dbe3e9" stroke-width="2"/>
+<rect x="45" y="134" width="420" height="352" rx="10" fill="#f3f7fb" stroke="#dbe3e9" stroke-width="1.5"/>
+<text x="60.0" y="165.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Two estimates</text>
+<rect x="78" y="206" width="354" height="82" rx="10" fill="white" stroke="#285eac" stroke-width="1.5"/>
+<text x="95.0" y="238.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">A: 22.0 °C   ·   σ² = 4.0</text>
+<text x="95.0" y="269.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">wA = 0.2</text>
+<rect x="78" y="308" width="354" height="82" rx="10" fill="white" stroke="#096d69" stroke-width="1.5"/>
+<text x="95.0" y="340.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">B: 24.0 °C   ·   σ² = 1.0</text>
+<text x="95.0" y="372.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start">wB = 0.8</text>
+<rect x="487" y="134" width="427" height="352" rx="10" fill="#f3f7fb" stroke="#dbe3e9" stroke-width="1.5"/>
+<text x="502.0" y="165.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Fusion and assumptions</text>
+<rect x="514" y="200" width="370" height="93" rx="10" fill="white" stroke="#096d69" stroke-width="1.5"/>
+<text x="698.0" y="238.0" fill="#096d69" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">x = 23.6 °C</text>
+<text x="698.0" y="269.0" fill="#4d6472" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="middle">σ² = 0.8 °C²</text>
+<text x="510.0" y="337.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Without correlation</text>
+<text x="882.0" y="337.0" fill="#285eac" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="end">0.80 °C²</text>
+<line x1="511.0" y1="353.0" x2="881.0" y2="353.0" stroke="#dbe3e9" stroke-width="1"/>
+<text x="510.0" y="393.0" fill="#223042" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">With ρ = 0.5</text>
+<text x="882.0" y="393.0" fill="#b76424" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="end">1.12 °C²</text>
+<text x="45.0" y="549.0" fill="#a6453f" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Common bias survives; averaging does not guarantee accuracy</text>
+</svg>

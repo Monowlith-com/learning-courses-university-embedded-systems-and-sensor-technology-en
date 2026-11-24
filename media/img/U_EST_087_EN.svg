@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="FIR and IIR step responses" xml:lang="en"> <title>FIR and IIR step responses</title> <desc>Comparison of step responses: FIR reaches one after three samples; IIR approaches gradually, with distinct state paths.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="40" y="53" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="bold" fill="#1b2936" text-anchor="start">FIR and IIR step responses</text>
+<text x="40" y="85" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">Normalized input step; zero initial state</text>
+<line x1="40" y1="104" x2="925" y2="104" stroke="#d5dfe5" stroke-width="2"/>
+<line x1="97" y1="480" x2="900" y2="480" stroke="#1b2936" stroke-width="2"/>
+<line x1="97" y1="480" x2="97" y2="167" stroke="#1b2936" stroke-width="2"/>
+<text x="48" y="480" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="start">0</text>
+<line x1="95" y1="475" x2="910" y2="475" stroke="#d5dfe5" stroke-width="1"/>
+<text x="48" y="343" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="start">0.5</text>
+<line x1="95" y1="338" x2="910" y2="338" stroke="#d5dfe5" stroke-width="1"/>
+<text x="48" y="205" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="start">1.0</text>
+<line x1="95" y1="200" x2="910" y2="200" stroke="#d5dfe5" stroke-width="1"/>
+<text x="155" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">0</text>
+<text x="238" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">1</text>
+<text x="321" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">2</text>
+<text x="404" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">3</text>
+<text x="487" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">4</text>
+<text x="570" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">5</text>
+<text x="653" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">6</text>
+<text x="736" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">7</text>
+<text x="819" y="510" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="normal" fill="#536779" text-anchor="middle">8</text>
+<path d="M155.0,383.3 L238.0,291.7 L321.0,200.0 L404.0,200.0 L487.0,200.0 L570.0,200.0 L653.0,200.0 L736.0,200.0 L819.0,200.0" stroke="#255daa" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155.0,406.2 L238.0,354.7 L321.0,316.0 L404.0,287.0 L487.0,265.3 L570.0,248.9 L653.0,236.7 L736.0,227.5 L819.0,220.6" stroke="#b85f20" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="155.0" cy="383.3" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="238.0" cy="291.7" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="321.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="404.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="487.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="570.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="653.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="736.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="819.0" cy="200.0" r="4" fill="#255daa" stroke="white" stroke-width="1.4"/>
+<circle cx="155.0" cy="406.2" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="238.0" cy="354.7" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="321.0" cy="316.0" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="404.0" cy="287.0" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="487.0" cy="265.3" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="570.0" cy="248.9" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="653.0" cy="236.7" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="736.0" cy="227.5" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<circle cx="819.0" cy="220.6" r="4" fill="#b85f20" stroke="white" stroke-width="1.4"/>
+<line x1="138" y1="547" x2="184" y2="547" stroke="#255daa" stroke-width="4"/>
+<text x="194" y="554" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="normal" fill="#255daa" text-anchor="start">FIR: 3 taps</text>
+<line x1="418" y1="547" x2="464" y2="547" stroke="#b85f20" stroke-width="4"/>
+<text x="475" y="554" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="normal" fill="#a9571d" text-anchor="start">IIR: feedback</text>
+<text x="793" y="557" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="normal" fill="#536779" text-anchor="start">n</text>
+</svg>

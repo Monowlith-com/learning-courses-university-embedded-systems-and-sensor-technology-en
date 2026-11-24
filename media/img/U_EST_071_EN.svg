@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Semiconductor sensing" xml:lang="en"> <title>Semiconductor sensing</title> <desc>Flowchart from physical stimulus to semiconductor element, contacts, analog readout, ADC, and calibrated interpretation.</desc>
+  
+
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="480" y="55" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#173047" text-anchor="middle" font-weight="bold">Semiconductor sensing</text>
+<text x="480" y="86" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#506577" text-anchor="middle" font-weight="normal">From a physical effect to a reconstructed result</text>
+<line x1="42" y1="108" x2="918" y2="108" stroke="#d7e4eb" stroke-width="2" />
+<rect x="30" y="195" width="139" height="107" rx="14" fill="#f3f6f8" stroke="#3475a3" stroke-width="2"/>
+<text x="99.5" y="233" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Physical</text>
+<text x="99.5" y="263" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">stimulus</text>
+<line x1="169" y1="248" x2="181" y2="248" stroke="#087d86" stroke-width="3" /><polygon points="181,248 170.0,243.0 170.0,253.0" fill="#087d86"/>
+<rect x="184" y="195" width="139" height="107" rx="14" fill="#eaf3f5" stroke="#3475a3" stroke-width="2"/>
+<text x="253.5" y="233" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Carrier</text>
+<text x="253.5" y="263" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">response</text>
+<line x1="323" y1="248" x2="335" y2="248" stroke="#087d86" stroke-width="3" /><polygon points="335,248 324.0,243.0 324.0,253.0" fill="#087d86"/>
+<rect x="338" y="195" width="139" height="107" rx="14" fill="#f3f6f8" stroke="#3475a3" stroke-width="2"/>
+<text x="407.5" y="233" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Contacts /</text>
+<text x="407.5" y="263" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">excitation</text>
+<line x1="477" y1="248" x2="489" y2="248" stroke="#087d86" stroke-width="3" /><polygon points="489,248 478.0,243.0 478.0,253.0" fill="#087d86"/>
+<rect x="492" y="195" width="139" height="107" rx="14" fill="#eaf3f5" stroke="#3475a3" stroke-width="2"/>
+<text x="561.5" y="233" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Analog</text>
+<text x="561.5" y="263" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">readout</text>
+<line x1="631" y1="248" x2="643" y2="248" stroke="#087d86" stroke-width="3" /><polygon points="643,248 632.0,243.0 632.0,253.0" fill="#087d86"/>
+<rect x="646" y="195" width="139" height="107" rx="14" fill="#f3f6f8" stroke="#3475a3" stroke-width="2"/>
+<text x="715.5" y="233" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">ADC /</text>
+<text x="715.5" y="263" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">digitizer</text>
+<line x1="785" y1="248" x2="797" y2="248" stroke="#087d86" stroke-width="3" /><polygon points="797,248 786.0,243.0 786.0,253.0" fill="#087d86"/>
+<rect x="800" y="195" width="139" height="107" rx="14" fill="#eaf3f5" stroke="#3475a3" stroke-width="2"/>
+<text x="869.5" y="233" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#173047" text-anchor="middle" font-weight="bold">Calibrated</text>
+<text x="869.5" y="263" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#173047" text-anchor="middle" font-weight="normal">quantity</text>
+<rect x="80" y="363" width="800" height="135" rx="14" fill="#f9fbfc" stroke="#d5e5ec" stroke-width="2"/>
+<text x="285" y="404" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" fill="#3475a3" text-anchor="middle" font-weight="bold">σ = q · n · μ</text>
+<text x="683" y="404" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" fill="#3475a3" text-anchor="middle" font-weight="bold">R = L / (σ · A)</text>
+<text x="480" y="446" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#506577" text-anchor="middle" font-weight="normal">Material model, not a calibrated data sheet</text>
+<text x="480" y="552" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#506577" text-anchor="middle" font-weight="normal">Simplified physical signal chain • fictional parameters</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-label="Input loading and voltage follower" xml:lang="en"> <title>Input loading and voltage follower</title> <desc>Source voltage and resistances at left; loaded and ideal-buffer outputs at right.</desc>
+  
+
+<rect width="960" height="600" fill="#fff"/>
+<text x="40" y="52" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#18212c" font-weight="bold" text-anchor="start">Input loading and voltage follower</text>
+<text x="40" y="83" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526173" font-weight="normal" text-anchor="start">Open-circuit source and loaded terminal</text>
+<line x1="40" y1="103" x2="920" y2="103" stroke="#c2cbd1" stroke-width="1.5"/>
+<text x="52" y="154" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#087a72" font-weight="bold" text-anchor="start">Thevenin-model</text>
+<circle cx="130" cy="300" r="43" fill="#fff" stroke="#18212c" stroke-width="2.5"/>
+<text x="130" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="normal" text-anchor="middle">Vₒc</text>
+<line x1="130" y1="257" x2="130" y2="210" stroke="#18212c" stroke-width="3"/>
+<line x1="130" y1="210" x2="225" y2="210" stroke="#18212c" stroke-width="3"/>
+<rect x="225" y="192" width="130" height="36" rx="4" fill="#f1f5fa" stroke="#18212c" stroke-width="2"/>
+<text x="290" y="218" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#18212c" font-weight="normal" text-anchor="middle">Rₛ = 10 kΩ</text>
+<line x1="355" y1="210" x2="478" y2="210" stroke="#18212c" stroke-width="3"/>
+<line x1="478" y1="210" x2="478" y2="250" stroke="#18212c" stroke-width="3"/>
+<rect x="453" y="250" width="50" height="100" rx="4" fill="#fcf1e8" stroke="#bd6726" stroke-width="2"/>
+<text x="518" y="300" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#a45a21" font-weight="normal" text-anchor="start">Rₗ</text>
+<line x1="478" y1="350" x2="478" y2="401" stroke="#18212c" stroke-width="3"/>
+<line x1="478" y1="401" x2="130" y2="401" stroke="#18212c" stroke-width="3"/>
+<line x1="130" y1="401" x2="130" y2="343" stroke="#18212c" stroke-width="3"/>
+<circle cx="478" cy="210" r="6" fill="#087a72" stroke="#087a72" stroke-width="2.5"/>
+<text x="492" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#087a72" font-weight="normal" text-anchor="start">Vᵢₙ</text>
+<text x="55" y="452" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" fill="#bd6726" font-weight="bold" text-anchor="start">Direct load: 0.9091 V</text>
+<text x="55" y="487" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#526173" font-weight="normal" text-anchor="start">Deviation: 9.09 %</text>
+<line x1="589" y1="191" x2="589" y2="474" stroke="#d1d9e0" stroke-width="2"/>
+<text x="618" y="172" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#087a72" font-weight="bold" text-anchor="start">Ideal buffer</text>
+<polygon points="660,242 660,348 774,295" fill="#fff" stroke="#087a72" stroke-width="3"/>
+<text x="708" y="301" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" fill="#087a72" font-weight="normal" text-anchor="middle">1</text>
+<line x1="607" y1="295" x2="660" y2="295" stroke="#087a72" stroke-width="3"/>
+<line x1="774" y1="295" x2="853" y2="295" stroke="#087a72" stroke-width="3"/>
+<text x="615" y="221" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#526173" font-weight="normal" text-anchor="start">1.000 V</text>
+<text x="790" y="275" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#087a72" font-weight="normal" text-anchor="start">1.000 V</text>
+<text x="621" y="395" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526173" font-weight="normal" text-anchor="start">Very high load impedance</text>
+<text x="618" y="424" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526173" font-weight="normal" text-anchor="start">only in ideal model</text>
+<text x="40" y="585" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#526173" font-weight="normal" text-anchor="start">Fictional parameters · Not hardware-validated</text>
+</svg>

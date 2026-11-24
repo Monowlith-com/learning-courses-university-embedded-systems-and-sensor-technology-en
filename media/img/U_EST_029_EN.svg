@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Counter rollover and timing error" xml:lang="en">
+<title>Counter rollover and timing error</title><desc>The counter wraps from 65535 to zero, yielding 136 ticks between 65500 and 100. A separate event series has timing errors of plus 3, minus 4, plus 9, and minus 2 microseconds.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+<text x="54" y="60" fill="#17202b" text-anchor="start" font-size="29" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Counter rollover and timing error</text>
+<text x="54" y="99" fill="#596b7b" text-anchor="start" font-size="18" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">1 MHz: one count corresponds to 1 µs</text>
+<line x1="54" y1="124" x2="906" y2="124" stroke="#c6ccd4" stroke-width="2"/>
+<text x="60" y="173" fill="#17202b" text-anchor="start" font-size="22" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Modulo 65536</text>
+<text x="60" y="334" fill="#596b7b" text-anchor="start" font-size="20" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">+ / – µs</text>
+<rect x="105" y="210" width="152" height="76" rx="12" fill="#ffffff" stroke="#077e79" stroke-width="2"/>
+<text x="181" y="256" fill="#17202b" text-anchor="middle" font-size="26" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">65500</text>
+<line x1="261" y1="247" x2="301" y2="247" stroke="#596b7b" stroke-width="3"/><path d="M291,241 L301,247 L291,253" stroke="#596b7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="305" y="210" width="152" height="76" rx="12" fill="#ffffff" stroke="#077e79" stroke-width="2"/>
+<text x="381" y="256" fill="#17202b" text-anchor="middle" font-size="26" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">65535</text>
+<line x1="461" y1="247" x2="501" y2="247" stroke="#596b7b" stroke-width="3"/><path d="M491,241 L501,247 L491,253" stroke="#596b7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="505" y="210" width="152" height="76" rx="12" fill="#ffffff" stroke="#ad6c28" stroke-width="2"/>
+<text x="581" y="256" fill="#17202b" text-anchor="middle" font-size="26" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">0</text>
+<line x1="661" y1="247" x2="701" y2="247" stroke="#596b7b" stroke-width="3"/><path d="M691,241 L701,247 L691,253" stroke="#596b7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="705" y="210" width="152" height="76" rx="12" fill="#ffffff" stroke="#077e79" stroke-width="2"/>
+<text x="781" y="256" fill="#17202b" text-anchor="middle" font-size="26" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">100</text>
+<text x="469" y="311" fill="#077e79" text-anchor="middle" font-size="22" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">136 ticks = 136 µs</text>
+<line x1="160" y1="455" x2="841" y2="455" stroke="#596b7b" stroke-width="2"/>
+<text x="85" y="460" fill="#596b7b" text-anchor="start" font-size="16" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">0</text>
+<line x1="235" y1="455" x2="235" y2="431" stroke="#077e79" stroke-width="4"/>
+<circle cx="235" cy="431" r="7" fill="#077e79"/>
+<text x="235" y="413" fill="#077e79" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">+3 µs</text>
+<text x="235" y="508" fill="#596b7b" text-anchor="middle" font-size="17" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">1</text>
+<line x1="403" y1="455" x2="403" y2="487" stroke="#ad6c28" stroke-width="4"/>
+<circle cx="403" cy="487" r="7" fill="#ad6c28"/>
+<text x="403" y="533" fill="#9a6024" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">-4 µs</text>
+<text x="403" y="508" fill="#596b7b" text-anchor="middle" font-size="17" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">2</text>
+<line x1="571" y1="455" x2="571" y2="383" stroke="#077e79" stroke-width="4"/>
+<circle cx="571" cy="383" r="7" fill="#077e79"/>
+<text x="571" y="365" fill="#077e79" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">+9 µs</text>
+<text x="571" y="508" fill="#596b7b" text-anchor="middle" font-size="17" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">3</text>
+<line x1="739" y1="455" x2="739" y2="471" stroke="#ad6c28" stroke-width="4"/>
+<circle cx="739" cy="471" r="7" fill="#ad6c28"/>
+<text x="739" y="533" fill="#9a6024" text-anchor="middle" font-size="18" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">-2 µs</text>
+<text x="739" y="508" fill="#596b7b" text-anchor="middle" font-size="17" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">4</text>
+<text x="470" y="580" fill="#596b7b" text-anchor="middle" font-size="18" font-weight="400" font-family="DejaVu Sans,Arial,sans-serif">min = −4 µs · max = +9 µs · p-p = 13 µs</text>
+</svg>

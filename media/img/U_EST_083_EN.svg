@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="SAR sampling and settling" xml:lang="en"> <title>SAR sampling and settling</title> <desc>Block diagram of analogue source, sampling capacitor, comparator and DAC reference, plus decreasing settling error.</desc>
+  
+
+<rect width="960" height="600" fill="white"/>
+<text x="36" y="48" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#18212c" font-weight="bold" text-anchor="start">SAR sampling and settling</text>
+<text x="36" y="80" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#536579" font-weight="normal" text-anchor="start">Hypothetical source 5 kΩ · 20 pF · 3.3 V · 12 bits</text>
+<line x1="36" y1="98" x2="925" y2="98" stroke="#d4dce3" stroke-width="2"/>
+<text x="43" y="140" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#18212c" font-weight="bold" text-anchor="start">Signal path (simplified model)</text>
+<rect x="45" y="173" width="173" height="93" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="131.5" y="208" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#087a72" font-weight="bold" text-anchor="middle">R = 5 kΩ</text>
+<text x="131.5" y="243" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#18212c" font-weight="normal" text-anchor="middle">Source</text>
+<rect x="271" y="173" width="164" height="93" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="353.0" y="208" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#087a72" font-weight="bold" text-anchor="middle">C = 20 pF</text>
+<text x="353.0" y="243" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#18212c" font-weight="normal" text-anchor="middle">Sample/Hold</text>
+<rect x="486" y="173" width="165" height="93" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="568.5" y="208" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#087a72" font-weight="bold" text-anchor="middle">Comparator</text>
+<text x="568.5" y="243" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#18212c" font-weight="normal" text-anchor="middle">SAR</text>
+<rect x="700" y="173" width="196" height="93" fill="#e9f3f5" stroke="#087a72" stroke-width="2" rx="5"/>
+<text x="798.0" y="208" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#087a72" font-weight="bold" text-anchor="middle">Code</text>
+<text x="798.0" y="243" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#18212c" font-weight="normal" text-anchor="middle">12 bit</text>
+<line x1="218" y1="220" x2="271" y2="220" stroke="#235aa8" stroke-width="3"/>
+<path d="M259,212 L271,220 L259,228" fill="none" stroke="#235aa8" stroke-width="3"/>
+<line x1="435" y1="220" x2="486" y2="220" stroke="#235aa8" stroke-width="3"/>
+<path d="M474,212 L486,220 L474,228" fill="none" stroke="#235aa8" stroke-width="3"/>
+<line x1="651" y1="220" x2="700" y2="220" stroke="#235aa8" stroke-width="3"/>
+<path d="M688,212 L700,220 L688,228" fill="none" stroke="#235aa8" stroke-width="3"/>
+<text x="51" y="318" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="#18212c" font-weight="bold" text-anchor="start">Residual error after input step</text>
+<line x1="115" y1="520" x2="795" y2="520" stroke="#18212c" stroke-width="2"/>
+<line x1="115" y1="520" x2="115" y2="347" stroke="#18212c" stroke-width="2"/>
+<text x="45" y="348" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#536579" font-weight="normal" text-anchor="start">log error</text>
+<path d="M115.00,365.00 L118.14,365.81 L121.28,366.61 L124.42,367.42 L127.56,368.22 L130.69,369.03 L133.83,369.83 L136.97,370.64 L140.11,371.44 L143.25,372.25 L146.39,373.06 L149.53,373.86 L152.67,374.67 L155.81,375.47 L158.94,376.28 L162.08,377.08 L165.22,377.89 L168.36,378.69 L171.50,379.50 L174.64,380.31 L177.78,381.11 L180.92,381.92 L184.06,382.72 L187.19,383.53 L190.33,384.33 L193.47,385.14 L196.61,385.94 L199.75,386.75 L202.89,387.56 L206.03,388.36 L209.17,389.17 L212.31,389.97 L215.44,390.78 L218.58,391.58 L221.72,392.39 L224.86,393.19 L228.00,394.00 L231.14,394.81 L234.28,395.61 L237.42,396.42 L240.56,397.22 L243.69,398.03 L246.83,398.83 L249.97,399.64 L253.11,400.44 L256.25,401.25 L259.39,402.06 L262.53,402.86 L265.67,403.67 L268.81,404.47 L271.94,405.28 L275.08,406.08 L278.22,406.89 L281.36,407.69 L284.50,408.50 L287.64,409.31 L290.78,410.11 L293.92,410.92 L297.06,411.72 L300.19,412.53 L303.33,413.33 L306.47,414.14 L309.61,414.94 L312.75,415.75 L315.89,416.56 L319.03,417.36 L322.17,418.17 L325.31,418.97 L328.44,419.78 L331.58,420.58 L334.72,421.39 L337.86,422.19 L341.00,423.00 L344.14,423.81 L347.28,424.61 L350.42,425.42 L353.56,426.22 L356.69,427.03 L359.83,427.83 L362.97,428.64 L366.11,429.44 L369.25,430.25 L372.39,431.06 L375.53,431.86 L378.67,432.67 L381.81,433.47 L384.94,434.28 L388.08,435.08 L391.22,435.89 L394.36,436.69 L397.50,437.50 L400.64,438.31 L403.78,439.11 L406.92,439.92 L410.06,440.72 L413.19,441.53 L416.33,442.33 L419.47,443.14 L422.61,443.94 L425.75,444.75 L428.89,445.56 L432.03,446.36 L435.17,447.17 L438.31,447.97 L441.44,448.78 L444.58,449.58 L447.72,450.39 L450.86,451.19 L454.00,452.00 L457.14,452.81 L460.28,453.61 L463.42,454.42 L466.56,455.22 L469.69,456.03 L472.83,456.83 L475.97,457.64 L479.11,458.44 L482.25,459.25 L485.39,460.06 L488.53,460.86 L491.67,461.67 L494.81,462.47 L497.94,463.28 L501.08,464.08 L504.22,464.89 L507.36,465.69 L510.50,466.50 L513.64,467.31 L516.78,468.11 L519.92,468.92 L523.06,469.72 L526.19,470.53 L529.33,471.33 L532.47,472.14 L535.61,472.94 L538.75,473.75 L541.89,474.56 L545.03,475.36 L548.17,476.17 L551.31,476.97 L554.44,477.78 L557.58,478.58 L560.72,479.39 L563.86,480.19 L567.00,481.00 L570.14,481.81 L573.28,482.61 L576.42,483.42 L579.56,484.22 L582.69,485.03 L585.83,485.83 L588.97,486.64 L592.11,487.44 L595.25,488.25 L598.39,489.06 L601.53,489.86 L604.67,490.67 L607.81,491.47 L610.94,492.28 L614.08,493.08 L617.22,493.89 L620.36,494.69 L623.50,495.50 L626.64,496.31 L629.78,497.11 L632.92,497.92 L636.06,498.72 L639.19,499.53 L642.33,500.33 L645.47,501.14 L648.61,501.94 L651.75,502.75 L654.89,503.56 L658.03,504.36 L661.17,505.17 L664.31,505.97 L667.44,506.78 L670.58,507.58 L673.72,508.39 L676.86,509.19 L680.00,510.00" fill="none" stroke="#235aa8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="115" y1="473.8818696129581" x2="781" y2="473.8818696129581" stroke="#b75e20" stroke-width="2" stroke-dasharray="6,5"/>
+<text x="795" y="476.8818696129581" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#b75e20" font-weight="normal" text-anchor="start">½ LSB</text>
+<line x1="585.8333333333334" y1="345" x2="585.8333333333334" y2="520" stroke="#087a72" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="548" y="553" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#087a72" font-weight="normal" text-anchor="start">1.0 µs</text>
+<text x="44" y="590" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#536579" font-weight="normal" text-anchor="start">Real inputs require datasheet values, not ideal RC assumptions.</text>
+</svg>
