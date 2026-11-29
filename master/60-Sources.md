@@ -2,9 +2,9 @@
 document_id: university_embedded_systems_en:sources
 series_id: university_embedded_systems_en:_index
 series_part: 134
-document_version: 0.1.4
+document_version: 0.1.5
 created: '2026-11-22'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Sources – Embedded Systems and Sensor Technology
 author: Stephan Kühn
 document_type: Support page
@@ -83,7 +83,7 @@ This bibliography inventories the external web sources actually cited by the pre
 - [Arm – How much stack memory do I need?](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/how-much-stack-memory-do-i-need-for-my-arm-cortex--m-applications) · Cited in: [M11-L1](30-M11-L01.md); exception-inclusive stack needs · Last accessed: 2026-11-22
 - [BIPM/JCGM – Guides in Metrology](https://www.bipm.org/en/committees/jc/jcgm/publications) · Cited in: [M19-L4](30-M19-L04.md); GUM 2008 and 2026 amendment on nonlinearity · Last accessed: 2026-11-22
 - [BIPM/JCGM – JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement](https://www.bipm.org/en/doi/10.59161/jcgm100-2008e) · Cited in: [M26-L3](30-M26-L03.md), [M26-L5](30-M26-L05.md); Rules for evaluating and expressing measurement uncertainty; quadratic combination needs model assumptions · Last accessed: 2026-11-22
-- [BIPM/JCGM – VIM 2.39: Calibration](https://jcgm.bipm.org/vim/en/2.39.html) · Cited in: [M19-L1](30-M19-L01.md), [M19-L2](30-M19-L02.md); VIM definition of calibration; Calibration conditions and scope · Last accessed: 2026-11-22
+- [BIPM/JCGM – VIM 2.39: Calibration](https://jcgm.bipm.org/vim/en/2.39.html) · Cited in: [M19-L1](30-M19-L01.md), [M19-L2](30-M19-L02.md); VIM definition of calibration; Calibration conditions and scope · Last accessed: 2026-11-22 · [Introduction](10-Introduction.md)
 - [BIPM/JCGM – VIM 2.41: Metrological Traceability](https://jcgm.bipm.org/vim/en/2.41.html) · Cited in: [M19-L1](30-M19-L01.md), [M19-L5](30-M19-L05.md); Definition of metrological traceability; Requirements for metrological traceability · Last accessed: 2026-11-22
 - [BIPM/JCGM – VIM 3.11: Adjustment](https://jcgm.bipm.org/vim/en/3.11.html) · Cited in: [M19-L1](30-M19-L01.md); Distinction between adjustment and calibration · Last accessed: 2026-11-22
 - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) · Cited in: [M5-L4](30-M05-L04.md), [M5-L5](30-M05-L05.md); Clear interfaces, type safety, and controlled resource use; Contracts, interfaces, and verifiable resource management · Last accessed: 2026-11-22
@@ -233,3 +233,15 @@ This bibliography inventories the external web sources actually cited by the pre
 ## Limits {#S3}
 
 Factual support, long-term URL availability, and material rights require separate checks. This is a source inventory, not independent peer review. [Course overview](20-Overview.md) · [Study path](50-Study-Path.md).
+
+## Computer History Museum – 1971: Microprocessor Integrates CPU Function onto a Single Chip {#S4}
+
+- [Computer History Museum – 1971: Microprocessor Integrates CPU Function onto a Single Chip](https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/) · 4004 development and microcontrollers · Last accessed: 2026-11-29 · Content verified: 2026-11-29
+
+Used in: [Introduction](10-Introduction.md)
+
+## NIST – Technical Device Cybersecurity Capabilities Catalog {#S5}
+
+- [NIST – Technical Device Cybersecurity Capabilities Catalog](https://pages.nist.gov/IoT-Device-Cybersecurity-Requirement-Catalogs/technical/) · Device identification, data and interface protection, secure updates · Last accessed: 2026-11-29 · Content verified: 2026-11-29
+
+Used in: [Introduction](10-Introduction.md)
